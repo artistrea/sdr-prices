@@ -1,0 +1,753 @@
+{
+  "antsdr-comparison": {
+    "AntSDR E200 AD9361": {
+      "at": "2026-09-10",
+      "corrected": [
+        "datasheet_url",
+        "price_raw",
+        "price_usd_max",
+        "price_usd_min",
+        "purchase_url"
+      ],
+      "note": "price copied from the primary crowdsupply AntSDR E200 row"
+    },
+    "AntSDR E200 AD9363": {
+      "at": "2026-09-10",
+      "corrected": [
+        "datasheet_url",
+        "price_raw",
+        "price_usd_max",
+        "price_usd_min",
+        "purchase_url"
+      ],
+      "note": "price copied from the primary crowdsupply AntSDR E200 row"
+    },
+    "Ettus B205mini": {
+      "at": "2026-09-10",
+      "corrected": [
+        "datasheet_url",
+        "price_raw",
+        "price_usd_max",
+        "price_usd_min",
+        "purchase_url"
+      ],
+      "note": "price copied from the ni-ettus USRP B205mini-i row"
+    },
+    "HackRF One": {
+      "at": "2026-09-10",
+      "corrected": [
+        "datasheet_url",
+        "purchase_url"
+      ],
+      "note": "Great Scott Gadgets HackRF One; duplicate of gnu-radio-wiki Hack RF One"
+    },
+    "LimeSDR mini 2.0": {
+      "at": "2026-09-10",
+      "corrected": [
+        "datasheet_url",
+        "purchase_url"
+      ],
+      "note": "duplicate of crowdsupply LimeSDR Mini 2.0 (already reviewed there)"
+    },
+    "PlutoSDR": {
+      "at": "2026-09-10",
+      "corrected": [
+        "datasheet_url",
+        "price_raw",
+        "price_usd_max",
+        "price_usd_min",
+        "purchase_url"
+      ],
+      "note": "same device as ADALM-Pluto; ADI list price"
+    },
+    "RTL-SDR": {
+      "at": "2026-09-10",
+      "corrected": [
+        "datasheet_url",
+        "price_raw",
+        "purchase_url"
+      ],
+      "note": "generic dongle class, no single price; numeric fields left null"
+    }
+  },
+  "crowdsupply": {
+    "AntSDR E200": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "clock_stability_ppm",
+        "datasheet_url",
+        "duplex",
+        "embedded",
+        "fpga",
+        "instantaneous_bandwidth",
+        "interface",
+        "open_source_level",
+        "rf_chipset",
+        "rx_channels",
+        "sample_rate",
+        "tx_channels",
+        "tx_power"
+      ],
+      "note": "datasheet moved from the raw docs GitHub repo to its rendered readthedocs site; freq range in DB (325 MHz-3.8 GHz) is the AD9363 variant"
+    },
+    "CaribouLite RPi HAT": {
+      "at": "2026-09-10",
+      "corrected": [
+        "availability"
+      ]
+    },
+    "DeepRad": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "channels_note",
+        "duplex",
+        "embedded",
+        "freq_max_hz",
+        "freq_min_hz",
+        "instantaneous_bandwidth",
+        "interface",
+        "open_source_level",
+        "rf_chipset",
+        "rf_frequency_range",
+        "rx_channels",
+        "sample_rate",
+        "tx_channels"
+      ],
+      "note": "PRICE FLAG: DB has $399 but current Crowd Supply configs are ~$80 single / ~$340 quad / ~$490 dev kit - left unchanged, needs a human call on which config the row represents"
+    },
+    "Integrive-100": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "channels_note",
+        "duplex",
+        "embedded",
+        "fpga",
+        "instantaneous_bandwidth",
+        "rf_chipset",
+        "rx_channels",
+        "sample_rate",
+        "tx_channels"
+      ],
+      "note": "datasheet_url still the crowdsupply page - HTWave has no standalone spec sheet I could find"
+    },
+    "KrakenSDR": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "duplex",
+        "embedded",
+        "instantaneous_bandwidth",
+        "interface",
+        "rf_chipset",
+        "sample_rate"
+      ]
+    },
+    "LimeNET Micro": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "channels_note",
+        "clock_stability_ppm",
+        "datasheet_url",
+        "duplex",
+        "embedded",
+        "fpga",
+        "gps",
+        "interface",
+        "open_source_level",
+        "rf_chipset",
+        "rx_channels",
+        "tx_channels"
+      ],
+      "note": "datasheet was a bare discourse forum root; moved to the myriadrf hardware-description wiki page"
+    },
+    "LimeNET Micro 2.0 Developer Edition": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "channels_note",
+        "clock_stability_ppm",
+        "datasheet_url",
+        "duplex",
+        "embedded",
+        "fpga",
+        "freq_max_hz",
+        "freq_min_hz",
+        "gps",
+        "instantaneous_bandwidth",
+        "interface",
+        "open_source_level",
+        "rf_chipset",
+        "rf_frequency_range",
+        "rx_channels",
+        "tx_channels"
+      ],
+      "note": "datasheet was just the Raspberry Pi CM4 datasheet PDF; moved to the LimeNET Micro 2.0 product page"
+    },
+    "LimeSDR": {
+      "at": "2026-09-10",
+      "corrected": [
+        "channels_note",
+        "datasheet_url",
+        "duplex",
+        "embedded",
+        "fpga",
+        "instantaneous_bandwidth",
+        "interface",
+        "open_source_level",
+        "rf_chipset",
+        "rx_channels",
+        "tx_channels",
+        "tx_power"
+      ]
+    },
+    "LimeSDR Micro": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "channels_note",
+        "datasheet_url",
+        "duplex",
+        "fpga",
+        "freq_max_hz",
+        "freq_min_hz",
+        "instantaneous_bandwidth",
+        "interface",
+        "open_source_level",
+        "rf_chipset",
+        "rf_frequency_range",
+        "rx_channels",
+        "tx_channels"
+      ],
+      "note": "datasheet was the crowdsupply page; moved to limemicro.com product page. No FPGA - uses NXP LA9310."
+    },
+    "LimeSDR Mini": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "availability",
+        "duplex",
+        "embedded",
+        "fpga",
+        "interface",
+        "open_source_level",
+        "rf_chipset",
+        "rx_channels",
+        "tx_channels"
+      ]
+    },
+    "LimeSDR Mini 2.0": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "datasheet_url",
+        "duplex",
+        "embedded",
+        "fpga",
+        "interface",
+        "purchase_url",
+        "rf_chipset",
+        "rx_channels",
+        "sample_rate",
+        "tx_channels",
+        "tx_power"
+      ]
+    },
+    "LimeSDR XTRX": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "channels_note",
+        "datasheet_url",
+        "duplex",
+        "embedded",
+        "fpga",
+        "freq_max_hz",
+        "freq_min_hz",
+        "instantaneous_bandwidth",
+        "interface",
+        "open_source_level",
+        "rf_chipset",
+        "rf_frequency_range",
+        "rx_channels",
+        "sample_rate",
+        "tx_channels"
+      ],
+      "note": "specs from myriadrf/Lime store; datasheet was a bare docs root that 301-redirects, pointed at the board-description page"
+    },
+    "PZSDR P047 RF-ADC and RF-DAC": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "channels_note",
+        "datasheet_url",
+        "duplex",
+        "embedded",
+        "fpga",
+        "interface",
+        "rf_chipset",
+        "rx_channels",
+        "tx_channels"
+      ],
+      "note": "datasheet was a generic Mouser Xilinx category page; moved to the Puzhi P047 product page"
+    },
+    "PZSDR P401": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "channels_note",
+        "datasheet_url",
+        "duplex",
+        "embedded",
+        "fpga",
+        "instantaneous_bandwidth",
+        "rf_chipset",
+        "rx_channels",
+        "sample_rate",
+        "tx_channels"
+      ],
+      "note": "datasheet was a generic Mouser Xilinx category page; moved to the Puzhi P401 product page"
+    },
+    "QuadRF": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "channels_note",
+        "datasheet_url",
+        "duplex",
+        "embedded",
+        "fpga",
+        "instantaneous_bandwidth",
+        "interface",
+        "open_source_level",
+        "rx_channels",
+        "tx_channels"
+      ],
+      "note": "datasheet host was mis-cased 'QuadRF.com/docs/'; real docs are scalerf.com/docs/. ADC bits not explicitly confirmed."
+    },
+    "SignalSDR Pro": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "datasheet_url",
+        "duplex",
+        "embedded",
+        "fpga",
+        "gps",
+        "instantaneous_bandwidth",
+        "interface",
+        "open_source_level",
+        "rf_chipset",
+        "rx_channels",
+        "sample_rate",
+        "tx_channels",
+        "tx_power"
+      ],
+      "note": "datasheet was a generic openwifi GitHub link; replaced with the Signalens product page"
+    },
+    "uSDR": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "channels_note",
+        "clock_stability_ppm",
+        "duplex",
+        "fpga",
+        "instantaneous_bandwidth",
+        "open_source_level",
+        "rf_chipset",
+        "rx_channels",
+        "sample_rate",
+        "tx_channels"
+      ],
+      "note": "datasheet_url (docs.wsdr.io) left as-is - it is the official WSDR docs site"
+    },
+    "xMASS SDR": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "channels_note",
+        "datasheet_url",
+        "duplex",
+        "fpga",
+        "instantaneous_bandwidth",
+        "interface",
+        "open_source_level",
+        "rf_chipset",
+        "rx_channels",
+        "sample_rate",
+        "tx_channels"
+      ],
+      "note": "datasheet moved from bare docs.wsdr.io to the xMASS product page"
+    },
+    "xSDR": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "datasheet_url",
+        "duplex",
+        "fpga",
+        "instantaneous_bandwidth",
+        "interface",
+        "open_source_level",
+        "rf_chipset",
+        "rx_channels",
+        "sample_rate",
+        "tx_channels"
+      ],
+      "note": "datasheet moved from bare docs.wsdr.io to the xSDR product page"
+    }
+  },
+  "gnu-radio-wiki": {
+    "ADALM-Pluto": {
+      "at": "2026-09-10",
+      "corrected": [
+        "datasheet_url",
+        "purchase_url"
+      ],
+      "note": "Analog Devices ADALM-PLUTO"
+    },
+    "Hack RF One": {
+      "at": "2026-09-10",
+      "corrected": [
+        "datasheet_url",
+        "purchase_url"
+      ],
+      "note": "Great Scott Gadgets HackRF One"
+    },
+    "LimeSDR": {
+      "at": "2026-09-10",
+      "corrected": [
+        "datasheet_url",
+        "purchase_url"
+      ],
+      "note": "duplicate of crowdsupply LimeSDR (already reviewed there)"
+    },
+    "LimeSDR Mini": {
+      "at": "2026-09-10",
+      "corrected": [
+        "datasheet_url",
+        "purchase_url"
+      ],
+      "note": "duplicate of crowdsupply LimeSDR Mini (already reviewed there); original v1, discontinued"
+    },
+    "New Horizons": {
+      "at": "2026-09-10",
+      "corrected": [],
+      "note": "GridRF NH7020: AD9361, Zynq-7020, dual-channel, 70 MHz-6 GHz, Pluto-like. Sold only via Alibaba/AliExpress resellers - no stable official purchase or datasheet URL found, left null."
+    },
+    "RTL-SDR E4000": {
+      "at": "2026-09-10",
+      "corrected": [
+        "datasheet_url",
+        "purchase_url"
+      ],
+      "note": "legacy RTL2832U + Elonics E4000 tuner dongle; E4000 long out of production"
+    },
+    "RTL-SDR R820T2": {
+      "at": "2026-09-10",
+      "corrected": [
+        "datasheet_url",
+        "purchase_url"
+      ],
+      "note": "generic RTL2832U + R820T2 dongle class (e.g. RTL-SDR Blog V3/V4)"
+    },
+    "Red Pitaya SDRlab122-16": {
+      "at": "2026-09-10",
+      "corrected": [
+        "datasheet_url",
+        "purchase_url",
+        "rf_frequency_range",
+        "sample_rate"
+      ],
+      "note": "16-bit ADC 122.88 MS/s, 14-bit DAC; Zynq 7020; GbE + USB. RX bandwidth ~500 MHz, TX ~60 MHz."
+    },
+    "USRP B2x0": {
+      "at": "2026-09-10",
+      "corrected": [
+        "datasheet_url",
+        "purchase_url"
+      ],
+      "note": "Ettus USRP B200/B210 family - covered in detail by the ni-ettus rows"
+    },
+    "XTRX CS": {
+      "at": "2026-09-10",
+      "corrected": [
+        "availability",
+        "datasheet_url",
+        "purchase_url"
+      ],
+      "note": "Fairwaves XTRX, Crowd Supply (CS) variant with Artix-7 35T; discontinued in favour of XTRX Pro"
+    },
+    "XTRX Pro": {
+      "at": "2026-09-10",
+      "corrected": [
+        "datasheet_url",
+        "purchase_url"
+      ],
+      "note": "Fairwaves XTRX Pro, Artix-7 50T; ~$599"
+    },
+    "bladeRF": {
+      "at": "2026-09-10",
+      "corrected": [
+        "datasheet_url",
+        "purchase_url"
+      ],
+      "note": "Nuand bladeRF x40/x115 - covered in detail by the nuand rows"
+    },
+    "bladeRF Micro 2.0": {
+      "at": "2026-09-10",
+      "corrected": [
+        "datasheet_url",
+        "purchase_url"
+      ],
+      "note": "Nuand bladeRF 2.0 micro - covered in detail by the nuand rows"
+    }
+  },
+  "ni-ettus": {
+    "Ettus USRP X410": {
+      "at": "2026-09-10",
+      "corrected": [
+        "price_raw",
+        "price_usd_max",
+        "price_usd_min"
+      ],
+      "note": "price from ettus.com product page"
+    },
+    "Ettus USRP X420": {
+      "at": "2026-09-10",
+      "corrected": [
+        "price_raw",
+        "price_usd_max",
+        "price_usd_min"
+      ],
+      "note": "price from ettus.com product page"
+    },
+    "Ettus USRP X440": {
+      "at": "2026-09-10",
+      "corrected": [
+        "price_raw",
+        "price_usd_max",
+        "price_usd_min"
+      ],
+      "note": "price from ettus.com product page"
+    },
+    "USRP B200": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "datasheet_url",
+        "fpga",
+        "price_raw",
+        "price_usd_max",
+        "price_usd_min",
+        "rf_chipset",
+        "sample_rate"
+      ],
+      "note": "price from ettus.com (board-only SKU)"
+    },
+    "USRP B200mini-i": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "datasheet_url",
+        "fpga",
+        "price_raw",
+        "price_usd_max",
+        "price_usd_min",
+        "rf_chipset",
+        "sample_rate"
+      ],
+      "note": "price from ettus.com"
+    },
+    "USRP B205mini-i": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "datasheet_url",
+        "fpga",
+        "price_raw",
+        "price_usd_max",
+        "price_usd_min",
+        "rf_chipset",
+        "sample_rate"
+      ],
+      "note": "price from ettus.com"
+    },
+    "USRP B206mini-i": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "price_raw",
+        "price_usd_max",
+        "price_usd_min",
+        "rf_chipset",
+        "sample_rate"
+      ],
+      "note": "price from ettus.com"
+    },
+    "USRP B210": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "datasheet_url",
+        "fpga",
+        "price_raw",
+        "price_usd_max",
+        "price_usd_min",
+        "rf_chipset",
+        "sample_rate"
+      ],
+      "note": "price from ettus.com"
+    },
+    "USRP-2900": {
+      "at": "2026-09-10",
+      "corrected": [
+        "price_raw",
+        "price_usd_max",
+        "price_usd_min"
+      ],
+      "note": "NI part has no online price; identical hardware to Ettus B200, price taken from there"
+    },
+    "USRP-2901": {
+      "at": "2026-09-10",
+      "corrected": [
+        "price_raw",
+        "price_usd_max",
+        "price_usd_min"
+      ],
+      "note": "NI part has no online price; identical hardware to Ettus B210, price taken from there"
+    },
+    "USRP-2944": {
+      "at": "2026-09-10",
+      "corrected": [
+        "price_raw"
+      ],
+      "note": "NI-only part, no public price; = X310 + 2x UBX-160 daughterboards. Estimate from Ettus component prices; numeric fields left null."
+    },
+    "USRP-2945": {
+      "at": "2026-09-10",
+      "corrected": [
+        "price_raw"
+      ],
+      "note": "NI-only part, no public price; = X310 + 2x TwinRX. Estimate from Ettus component prices; numeric fields left null."
+    },
+    "USRP-2954": {
+      "at": "2026-09-10",
+      "corrected": [
+        "price_raw"
+      ],
+      "note": "NI-only part, no public price; = USRP-2944 config plus GPSDO (~$1,230). Estimate; numeric fields left null."
+    },
+    "USRP-2955": {
+      "at": "2026-09-10",
+      "corrected": [
+        "price_raw"
+      ],
+      "note": "NI-only part, no public price; = USRP-2945 config plus GPSDO (~$1,230). Estimate; numeric fields left null."
+    },
+    "USRP-2974": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "clock_stability_ppm",
+        "embedded",
+        "fpga",
+        "freq_max_hz",
+        "freq_min_hz",
+        "instantaneous_bandwidth",
+        "price_raw",
+        "price_usd_max",
+        "price_usd_min",
+        "rf_frequency_range"
+      ],
+      "note": "price from ettus.com"
+    }
+  },
+  "nuand": {
+    "bladeRF 2.0 micro xA4 THERMAL": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "clock_stability_ppm",
+        "fpga",
+        "gps",
+        "instantaneous_bandwidth",
+        "rf_chipset",
+        "sample_rate",
+        "tx_power"
+      ],
+      "note": "xA4 with industrial temperature grade FPGA; sample_rate normalised from '61.44MHz' string to number"
+    },
+    "bladeRF 2.0 micro xA5": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "clock_stability_ppm",
+        "fpga",
+        "gps",
+        "instantaneous_bandwidth",
+        "rf_chipset",
+        "sample_rate",
+        "tx_power"
+      ],
+      "note": "sample_rate normalised from '61.44MHz' string to number"
+    },
+    "bladeRF x115": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "clock_stability_ppm",
+        "duplex",
+        "fpga",
+        "gps",
+        "instantaneous_bandwidth",
+        "interface",
+        "rf_chipset",
+        "rx_channels",
+        "sample_rate",
+        "tx_channels",
+        "tx_power"
+      ],
+      "note": "original bladeRF, 115 kLE FPGA option"
+    },
+    "bladeRF x115 THERMAL": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "clock_stability_ppm",
+        "duplex",
+        "fpga",
+        "gps",
+        "instantaneous_bandwidth",
+        "interface",
+        "rf_chipset",
+        "rx_channels",
+        "sample_rate",
+        "tx_channels",
+        "tx_power"
+      ],
+      "note": "x115 with industrial temperature grade FPGA; otherwise identical to x115"
+    },
+    "bladeRF x40": {
+      "at": "2026-09-10",
+      "corrected": [
+        "adc_dac_resolution_bits",
+        "clock_stability_ppm",
+        "duplex",
+        "fpga",
+        "gps",
+        "instantaneous_bandwidth",
+        "rf_chipset",
+        "rx_channels",
+        "sample_rate",
+        "tx_channels",
+        "tx_power"
+      ],
+      "note": "original bladeRF, 40 kLE FPGA option; specs from Nuand bladeRF-brief"
+    }
+  }
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "name": "bladeRF 2.0 micro xA4 THERMAL",
+    "url": "https://www.nuand.com/product/bladerf-2-0-micro-xa4-thermal/",
+    "price_usd": 1325.0,
+    "sku": "BRFM-XA4-HT",
+    "description": "bladeRF 2.0 micro xA4 Thermal is functionally identical to the bladeRF 2.0 micro xA4. The units feature improved temperate grade components that make them more suitable for operating in thermally challenging environments. bladeRF 2.0 micro xA4 THERMAL, improved temperature range FPGA, 47MHz to 6GHz frequency range, 61.44MHz sampling rate, 2×2 MIMO channels USB 3.0 SuperSpeed Software Defined Radio.",
+    "image_url": "https://www.nuand.com/wp-content/uploads/2018/08/bladeRF_micro_sq-450x450.png",
+    "is_sdr": true
+  },
+  {
+    "name": "bladeRF x115",
+    "url": "https://www.nuand.com/product/bladerf-x115/",
+    "price_usd": 780.0,
+    "sku": "BRF-115",
+    "description": "The bladeRF x115 comes with a larger 115KLE Cyclone IV FPGA that provides additional room for hardware accelerators and signal processing chains including FFTs, Turbo Decoders, transmit modulators/filters, and receive acquisition correlators for burst modems.",
+    "image_url": "https://www.nuand.com/wp-content/uploads/2013/05/DSC0044small.png",
+    "is_sdr": true
+  },
+  {
+    "name": "bladeRF x40",
+    "url": "https://www.nuand.com/product/bladerf-x40/",
+    "price_usd": 520.0,
+    "sku": "BRF-40",
+    "description": "The bladeRF x40 is a low-cost USB 3.0 Software Defined Radio. The 40KLE option makes the bladeRF the essential low-cost RF transceiver kit for both hobbyists, and RF enthusiasts.",
+    "image_url": "https://www.nuand.com/wp-content/uploads/2013/05/DSC0044small.png",
+    "is_sdr": true
+  },
+  {
+    "name": "bladeRF x115 THERMAL",
+    "url": "https://www.nuand.com/product/bladerf-x115-thermal/",
+    "price_usd": 1730.0,
+    "sku": "BRF-115-HT",
+    "description": "The bladeRF x115 Thermal is functionally identical to the bladeRF x115. The units feature improved temperate grade components that make them more suitable for operating in thermally challenging environments.",
+    "image_url": "https://www.nuand.com/wp-content/uploads/2013/05/DSC0044small.png",
+    "is_sdr": true
+  },
+  {
+    "name": "bladeRF 2.0 micro xA5",
+    "url": "https://www.nuand.com/product/bladerf-xa5/",
+    "price_usd": 670.0,
+    "sku": "BRFM-XA5",
+    "description": "bladeRF 2.0 micro xA5, 47MHz to 6GHz frequency range, 61.44MHz sampling rate, 2×2 MIMO channels USB 3.0 SuperSpeed Software Defined Radio.",
+    "image_url": "https://www.nuand.com/wp-content/uploads/2018/08/bladeRF_micro_sq-450x450.png",
+    "is_sdr": true
+  },
+  {
+    "name": "bladeRF 2.0 micro xA4 THERMAL",
+    "url": "https://www.nuand.com/product/bladerf-2-0-micro-xa4-thermal/",
+    "price_usd": 1325.0,
+    "sku": "BRFM-XA4-HT",
+    "description": "bladeRF 2.0 micro xA4 Thermal is functionally identical to the bladeRF 2.0 micro xA4. The units feature improved temperate grade components that make them more suitable for operating in thermally challenging environments. bladeRF 2.0 micro xA4 THERMAL, improved temperature range FPGA, 47MHz to 6GHz frequency range, 61.44MHz sampling rate, 2×2 MIMO channels USB 3.0 SuperSpeed Software Defined Radio.",
+    "image_url": "https://www.nuand.com/wp-content/uploads/2018/08/bladeRF_micro_sq-450x450.png",
+    "is_sdr": true
+  },
+  {
+    "name": "bladeRF x115",
+    "url": "https://www.nuand.com/product/bladerf-x115/",
+    "price_usd": 780.0,
+    "sku": "BRF-115",
+    "description": "The bladeRF x115 comes with a larger 115KLE Cyclone IV FPGA that provides additional room for hardware accelerators and signal processing chains including FFTs, Turbo Decoders, transmit modulators/filters, and receive acquisition correlators for burst modems.",
+    "image_url": "https://www.nuand.com/wp-content/uploads/2013/05/DSC0044small.png",
+    "is_sdr": true
+  },
+  {
+    "name": "bladeRF x40",
+    "url": "https://www.nuand.com/product/bladerf-x40/",
+    "price_usd": 520.0,
+    "sku": "BRF-40",
+    "description": "The bladeRF x40 is a low-cost USB 3.0 Software Defined Radio. The 40KLE option makes the bladeRF the essential low-cost RF transceiver kit for both hobbyists, and RF enthusiasts.",
+    "image_url": "https://www.nuand.com/wp-content/uploads/2013/05/DSC0044small.png",
+    "is_sdr": true
+  },
+  {
+    "name": "bladeRF x115 THERMAL",
+    "url": "https://www.nuand.com/product/bladerf-x115-thermal/",
+    "price_usd": 1730.0,
+    "sku": "BRF-115-HT",
+    "description": "The bladeRF x115 Thermal is functionally identical to the bladeRF x115. The units feature improved temperate grade components that make them more suitable for operating in thermally challenging environments.",
+    "image_url": "https://www.nuand.com/wp-content/uploads/2013/05/DSC0044small.png",
+    "is_sdr": true
+  }
+]

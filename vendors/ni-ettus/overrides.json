@@ -1,0 +1,100 @@
+{
+  "Ettus USRP X410": {
+    "price_raw": "US$ 33,020 - ettus.com (787272-01), Sep 2026; power cord not included",
+    "price_usd_max": 33020,
+    "price_usd_min": 33020
+  },
+  "Ettus USRP X420": {
+    "price_raw": "US$ 52,920 - ettus.com (789917-01), Sep 2026; power cord not included",
+    "price_usd_max": 52920,
+    "price_usd_min": 52920
+  },
+  "Ettus USRP X440": {
+    "price_raw": "US$ 32,231 - ettus.com (788670-01), Sep 2026; power cord not included",
+    "price_usd_max": 32231,
+    "price_usd_min": 32231
+  },
+  "USRP B200": {
+    "adc_dac_resolution_bits": 12,
+    "datasheet_url": "https://kb.ettus.com/B200/B210/B200mini/B205mini",
+    "fpga": "AMD Xilinx Spartan-6 XC6SLX75",
+    "price_raw": "US$ 1,462 - ettus.com board only (782980-01), Sep 2026",
+    "price_usd_max": 1462,
+    "price_usd_min": 1462,
+    "rf_chipset": "Analog Devices AD9364",
+    "sample_rate": "61.44 MS/s"
+  },
+  "USRP B200mini-i": {
+    "adc_dac_resolution_bits": 12,
+    "datasheet_url": "https://kb.ettus.com/B200/B210/B200mini/B205mini",
+    "fpga": "AMD Xilinx Spartan-6 XC6SLX75",
+    "price_raw": "US$ 1,735 - ettus.com (785887-01), Sep 2026",
+    "price_usd_max": 1735,
+    "price_usd_min": 1735,
+    "rf_chipset": "Analog Devices AD9364",
+    "sample_rate": "61.44 MS/s"
+  },
+  "USRP B205mini-i": {
+    "adc_dac_resolution_bits": 12,
+    "datasheet_url": "https://kb.ettus.com/B200/B210/B200mini/B205mini",
+    "fpga": "AMD Xilinx Spartan-6 XC6SLX150",
+    "price_raw": "US$ 1,875 - ettus.com (785888-01), Sep 2026",
+    "price_usd_max": 1875,
+    "price_usd_min": 1875,
+    "rf_chipset": "Analog Devices AD9364",
+    "sample_rate": "61.44 MS/s"
+  },
+  "USRP B206mini-i": {
+    "adc_dac_resolution_bits": 12,
+    "price_raw": "US$ 1,820 - ettus.com (789155-01), Sep 2026",
+    "price_usd_max": 1820,
+    "price_usd_min": 1820,
+    "rf_chipset": "Analog Devices AD9364",
+    "sample_rate": "61.44 MS/s"
+  },
+  "USRP B210": {
+    "adc_dac_resolution_bits": 12,
+    "datasheet_url": "https://kb.ettus.com/B200/B210/B200mini/B205mini",
+    "fpga": "AMD Xilinx Spartan-6 XC6SLX150",
+    "price_raw": "US$ 2,387 - ettus.com kit (782981-01), Sep 2026",
+    "price_usd_max": 2387,
+    "price_usd_min": 2387,
+    "rf_chipset": "Analog Devices AD9361",
+    "sample_rate": "61.44 MS/s"
+  },
+  "USRP-2900": {
+    "price_raw": "US$ 1,462 - rebadged Ettus B200 (784039-01 = B200 782980-01)",
+    "price_usd_max": 1462,
+    "price_usd_min": 1462
+  },
+  "USRP-2901": {
+    "price_raw": "US$ 2,387 - rebadged Ettus B210 (784040-01 = B210 782981-01)",
+    "price_usd_max": 2387,
+    "price_usd_min": 2387
+  },
+  "USRP-2944": {
+    "price_raw": "~ US$ 16,750 (est.: Ettus X310 $11,462 + 2x UBX-160 $2,645)"
+  },
+  "USRP-2945": {
+    "price_raw": "~ US$ 23,060 (est.: Ettus X310 $11,462 + 2x TwinRX $5,800)"
+  },
+  "USRP-2954": {
+    "price_raw": "~ US$ 18,000 (est.: X310 + 2x UBX-160 + GPSDO)"
+  },
+  "USRP-2955": {
+    "price_raw": "~ US$ 24,300 (est.: X310 + 2x TwinRX + GPSDO)"
+  },
+  "USRP-2974": {
+    "adc_dac_resolution_bits": 14,
+    "clock_stability_ppm": "GPS-disciplined OCXO",
+    "embedded": true,
+    "fpga": "AMD Xilinx Kintex-7 XC7K410T",
+    "freq_max_hz": 6000000000,
+    "freq_min_hz": 10000000,
+    "instantaneous_bandwidth": "160 MHz",
+    "price_raw": "US$ 28,338 - ettus.com (785606-01), Sep 2026",
+    "price_usd_max": 28338,
+    "price_usd_min": 28338,
+    "rf_frequency_range": "10 MHz to 6 GHz"
+  }
+}

@@ -1,0 +1,752 @@
+<table class="wikitable">
+
+<tbody><tr>
+<th>
+</th>
+<th>XTRX CS
+</th>
+<th>XTRX Pro
+</th>
+<th>USRP B2x0
+</th>
+<th>bladeRF
+</th>
+<th>bladeRF Micro 2.0
+</th>
+<th>LimeSDR
+</th>
+<th>LimeSDR Mini
+</th>
+<th>Red Pitaya SDRlab122-16
+</th>
+<th>RTL-SDR R820T2
+</th>
+<th>RTL-SDR E4000
+</th>
+<th>ADALM-Pluto
+</th>
+<th>New Horizons
+</th>
+<th>Hack RF One
+</th></tr>
+<tr>
+<td>Tuning range
+</td>
+<td>30 MHz - 3.7 GHz
+</td>
+<td>30 MHz - 3.7 GHz
+</td>
+<td>70 MHz - 6 GHz
+</td>
+<td>300 MHz - 3.8 GHz
+</td>
+<td>47 Mhz - 6 Ghz
+</td>
+<td>100 kHz - 3.8 GHz
+</td>
+<td>10 MHz - 3.5 GHz
+</td>
+<td>300 kHz - 60 MHz (550 MHz)
+</td>
+<td>22 MHz - 2.2 GHz
+</td>
+<td>65 MHz - 2300 MHz, gap@1100 MHz
+</td>
+<td>325 MHz - 3800 MHz
+</td>
+<td>70 MHz - 6 GHz
+</td>
+<td>1 MHz - 6000 MHz
+</td></tr>
+<tr>
+<td>Duplex
+</td>
+<td>Full MIMO
+</td>
+<td>Full MIMO
+</td>
+<td>Full MIMO
+</td>
+<td>Full SISO
+</td>
+<td>Full MIMO
+</td>
+<td>Full MIMO
+</td>
+<td>Full SISO
+</td>
+<td>Full 2x2 MIMO
+</td>
+<td>RX only
+</td>
+<td>Rx only
+</td>
+<td>Full SISO
+</td>
+<td>Full MIMO
+</td>
+<td>SISO Half Duplex
+</td></tr>
+<tr>
+<td>ADC/DAC resolution
+</td>
+<td>12-bit
+</td>
+<td>12-bit
+</td>
+<td>12-bit
+</td>
+<td>12-bit
+</td>
+<td>12-bit
+</td>
+<td>12-bit
+</td>
+<td>12-bit
+</td>
+<td>16-bit
+</td>
+<td>8-bit
+</td>
+<td>8-bit
+</td>
+<td>12-bit
+</td>
+<td>12-bit
+</td>
+<td>8-bit
+</td></tr>
+<tr>
+<td>Max RF bandwidth
+</td>
+<td>120 MHz
+</td>
+<td>120 MSPS SISO / 90 MSPS MIMO
+</td>
+<td>56 MHz
+</td>
+<td>28 MHz
+</td>
+<td>56 Mhz
+</td>
+<td>61.44 MHz
+</td>
+<td>30.72 MHz
+</td>
+<td>550 MHz
+</td>
+<td>3.2 Mhz
+</td>
+<td>
+</td>
+<td>20 MHz *limited by USB 2.0 and software to ~4Mhz
+</td>
+<td>56 MHz / CH
+</td>
+<td>
+</td></tr>
+<tr>
+<td>Rx Noise Figure dB
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>&lt;3.5
+</td>
+<td>
+</td>
+<td>
+</td></tr>
+<tr>
+<td>Channels
+</td>
+<td>2
+</td>
+<td>2
+</td>
+<td>1 (2 for B210)
+</td>
+<td>1
+</td>
+<td>2
+</td>
+<td>2
+</td>
+<td>1
+</td>
+<td>2 RX + 2 Tx
+</td>
+<td>1 Rx only
+</td>
+<td>1 Rx only
+</td>
+<td>1
+</td>
+<td>2
+</td>
+<td>1 Half Duplex
+</td></tr>
+<tr>
+<td>Transmit power
+</td>
+<td>0 to 10dBm
+</td>
+<td>0 to 10dBm
+</td>
+<td>10dBm+
+</td>
+<td>6dBm
+</td>
+<td>8dBm
+</td>
+<td>0 to 10dBm
+</td>
+<td>0 to 10dBm
+</td>
+<td>±0.5V / +4 dBm
+</td>
+<td>none
+</td>
+<td>none
+</td>
+<td>7 dBm
+</td>
+<td>9.7
+</td>
+<td>0 - 15 dBm freq dependent
+</td></tr>
+<tr>
+<td>RF chipset
+</td>
+<td>LMS7002M
+</td>
+<td>LMS7002M
+</td>
+<td>AD9364 or AD9361
+</td>
+<td>LMS6002M
+</td>
+<td>AD9361
+</td>
+<td>LMS7002M
+</td>
+<td>LMS7002M
+</td>
+<td>LTC2185 + AD9767
+</td>
+<td>R820T2
+</td>
+<td>E4000
+</td>
+<td>AD9363
+</td>
+<td>AD9361
+</td>
+<td>MAX 2837/Max5864
+</td></tr>
+<tr>
+<td>FPGA
+</td>
+<td>Xilinx Artix7 35T
+</td>
+<td>Xilinx Artix7 50T
+</td>
+<td>Xilinx XC6SLX75
+</td>
+<td>Altera 40KLE/115KLE
+</td>
+<td>Intel Cyclone V
+</td>
+<td>Altera 40KLE
+</td>
+<td>Altera MAX 10
+</td>
+<td>Xilinx Zynq 7020
+</td>
+<td>none
+</td>
+<td>None
+</td>
+<td>Xilinx Zynq 7000
+</td>
+<td>Zync-7020
+</td>
+<td>XC2C64A-7VQ100C CPLD
+</td></tr>
+<tr>
+<td>FPGA Gates, DSP slices
+</td>
+<td>33k, 90 DSP
+</td>
+<td>52k, 120 DPS
+</td>
+<td>75k, 132 DSP
+</td>
+<td>40K, 58 DSP opt 115k
+</td>
+<td>49-301k, 66-342DSP
+</td>
+<td>40K, 58 DSP
+</td>
+<td>16k, 45 mult
+</td>
+<td>85K Logic Cells (~1.3M Gates)
+</td>
+<td>0, 0
+</td>
+<td>0, 0
+</td>
+<td>35K
+</td>
+<td>85k
+</td>
+<td>64 Macro cell
+</td></tr>
+<tr>
+<td>Industrial temperature range
+</td>
+<td>no
+</td>
+<td>yes
+</td>
+<td>no
+</td>
+<td>Optional
+</td>
+<td>Optional
+</td>
+<td>no
+</td>
+<td>no
+</td>
+<td>0 - 55 C
+</td>
+<td>no
+</td>
+<td>no
+</td>
+<td>10-40C
+</td>
+<td>
+</td>
+<td>
+</td></tr>
+<tr>
+<td>Temperature sensors
+</td>
+<td>yes
+</td>
+<td>yes
+</td>
+<td>no
+</td>
+<td>no
+</td>
+<td>yes
+</td>
+<td>yes
+</td>
+<td>no
+</td>
+<td>yes
+</td>
+<td>no
+</td>
+<td>No
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td></tr>
+<tr>
+<td>Frequency stability
+</td>
+<td>±0.5 w/o &lt;±0.01 ppm w/GPS
+</td>
+<td>±0.1 w/o &lt;±0.01 ppm w/GPS
+</td>
+<td>±2 ppm
+</td>
+<td>±1 ppm
+</td>
+<td>±2.5 ppm
+</td>
+<td>±2.5 ppm
+</td>
+<td>±2.5 ppm
+</td>
+<td>up to ±12.00 or ext. ck option
+</td>
+<td>±0.5-25 ppm options
+</td>
+<td>±0.5-25 ppm options
+</td>
+<td>± 25 ppm
+</td>
+<td>± 15 ppm
+</td>
+<td>
+</td></tr>
+<tr>
+<td>TCXO
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>VCTCXO
+</td>
+<td>
+</td>
+<td>VCTCXO
+</td>
+<td>122.88 MHz 14bit
+</td>
+<td>Optional
+</td>
+<td>Optional
+</td>
+<td>
+</td>
+<td>VCTCXO 40MHZ (W/16bit DAC 0.2PPM max)
+</td>
+<td>opt. 0.5ppm TXCO
+</td></tr>
+<tr>
+<td>GPS synchronization
+</td>
+<td>on board
+</td>
+<td>on board
+</td>
+<td>Addon (+$636)
+</td>
+<td>no
+</td>
+<td>no
+</td>
+<td>no
+</td>
+<td>no
+</td>
+<td>no
+</td>
+<td>no
+</td>
+<td>no
+</td>
+<td>No
+</td>
+<td>optional expansion
+</td>
+<td>No
+</td></tr>
+<tr>
+<td>Bus/interface
+</td>
+<td>PCIe, opt USB 3 adapter $85
+</td>
+<td>PCIe, opt USB 3 adapter $85
+</td>
+<td>USB 3
+</td>
+<td>USB 3
+</td>
+<td>USB 3
+</td>
+<td>USB 3
+</td>
+<td>USB 3
+</td>
+<td>Gbit Ethernet + opt. WiFi
+</td>
+<td>USB 2
+</td>
+<td>USB 2
+</td>
+<td>USB 2.0 OTG
+</td>
+<td>USB 2.0+ETH
+</td>
+<td>USB 2.0 HS
+</td></tr>
+<tr>
+<td>CPU/Bus Interface
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>Cypress FX3
+</td>
+<td>CY3014
+</td>
+<td>-
+</td>
+<td>RTL2832U
+</td>
+<td>RTL2832U
+</td>
+<td>Dual A9,667MHz,
+</td>
+<td>
+</td>
+<td>LPC4320
+</td></tr>
+<tr>
+<td>Raw bus bandwidth
+</td>
+<td>10 Gbit/s
+</td>
+<td>10 Gbit/s
+</td>
+<td>5 Gbit/s
+</td>
+<td>5 Gbit/s
+</td>
+<td>5 Gbit/sec
+</td>
+<td>5 Gbit/s
+</td>
+<td>5 Gbit/s
+</td>
+<td>-
+</td>
+<td>480 Mbit/s
+</td>
+<td>480 Mbit/s
+</td>
+<td>480 Mbits/s
+</td>
+<td>480 MBit/s 1000 MB/s (ETH)
+</td>
+<td>480 MBit/s
+</td></tr>
+<tr>
+<td>Dimensions
+</td>
+<td>30 × 51 mm
+</td>
+<td>30 × 51 mm
+</td>
+<td>97 x 155 mm
+</td>
+<td>87 x 131 mm
+</td>
+<td>63 x 102 mm
+</td>
+<td>100 x 60 mm
+</td>
+<td>69 x 31.4 mm
+</td>
+<td>110 x 67 mm
+</td>
+<td>40 x 60 mm typical
+</td>
+<td>40 x 60 mm typical
+</td>
+<td>117 x 79 mm
+</td>
+<td>75mm*102mm
+</td>
+<td>
+</td></tr>
+<tr>
+<td>Extra features
+</td>
+<td>GPIO, GPS, SIM card
+</td>
+<td>GPIO, GPS, SIM card
+</td>
+<td>GPIO
+</td>
+<td>GPIO
+</td>
+<td>
+</td>
+<td>GPIO
+</td>
+<td>GPIO
+</td>
+<td>16GPIO, SD Card, LinuxOS, USB
+</td>
+<td>SMA optional
+</td>
+<td>SMA optional
+</td>
+<td>
+</td>
+<td>optional LCD, GPS
+</td>
+<td>GPIO, RTC, opt case LCD
+</td></tr>
+<tr>
+<td>Clock Sync
+</td>
+<td>Yes
+</td>
+<td>Yes
+</td>
+<td>Yes
+</td>
+<td>Yes
+</td>
+<td>Yes, In/Out, Ref
+</td>
+<td>Yes, In/Out
+</td>
+<td>Yes, In
+</td>
+<td>Optional
+</td>
+<td>No
+</td>
+<td>No
+</td>
+<td>
+</td>
+<td>connector
+</td>
+<td>In/Out
+</td></tr>
+<tr>
+<td>Time stamp Sync
+</td>
+<td>Yes
+</td>
+<td>Yes
+</td>
+<td>Yes
+</td>
+<td>Yes
+</td>
+<td>Yes
+</td>
+<td>No
+</td>
+<td>No
+</td>
+<td>No
+</td>
+<td>No
+</td>
+<td>No
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td></tr>
+<tr>
+<td>Bias T
+</td>
+<td>No
+</td>
+<td>No
+</td>
+<td>No
+</td>
+<td>Yes
+</td>
+<td>Optional
+</td>
+<td>No
+</td>
+<td>No
+</td>
+<td>
+</td>
+<td>Optional
+</td>
+<td>Optional
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>No
+</td></tr>
+<tr>
+<td>ANT/CLK Connectors
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>2Rx/2Tx + 3CLK U.FL
+</td>
+<td>6 Rx/4Tx+2CLK U.FL
+</td>
+<td>2 SMA, 1 U.FL Clk
+</td>
+<td>2 RX + 2 TX SMA
+</td>
+<td>Chip optional SMA
+</td>
+<td>Chip optional SMA
+</td>
+<td>SMA x 2
+</td>
+<td>4 SMA (1 SMA opt GPS)
+</td>
+<td>1 ANT + 2 CLK SMA
+</td></tr>
+<tr>
+<td>Price - typical US$
+</td>
+<td>$260
+</td>
+<td>$490
+</td>
+<td>$686 - $1,119 2 CH clones ~$715
+</td>
+<td>$415
+</td>
+<td>$480-$720
+</td>
+<td>$299
+</td>
+<td>$139
+</td>
+<td>700$
+</td>
+<td>$10 - $40
+</td>
+<td>$10 - $40
+</td>
+<td>$249
+</td>
+<td>$642+$220 expansion
+</td>
+<td>$300 official, down to ~$90 PCBA clones
+</td></tr></tbody></table>

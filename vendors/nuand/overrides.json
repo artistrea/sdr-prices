@@ -1,0 +1,63 @@
+{
+  "bladeRF 2.0 micro xA4 THERMAL": {
+    "adc_dac_resolution_bits": 12,
+    "clock_stability_ppm": "±1 ppm (VCTCXO)",
+    "fpga": "Intel Cyclone V 49 kLE, industrial temp grade",
+    "gps": false,
+    "instantaneous_bandwidth": 56,
+    "rf_chipset": "Analog Devices AD9361",
+    "sample_rate": 61.44,
+    "tx_power": 8
+  },
+  "bladeRF 2.0 micro xA5": {
+    "adc_dac_resolution_bits": 12,
+    "clock_stability_ppm": "±1 ppm (VCTCXO)",
+    "fpga": "Intel Cyclone V 77 kLE",
+    "gps": false,
+    "instantaneous_bandwidth": 56,
+    "rf_chipset": "Analog Devices AD9361",
+    "sample_rate": 61.44,
+    "tx_power": 8
+  },
+  "bladeRF x115": {
+    "adc_dac_resolution_bits": 12,
+    "clock_stability_ppm": "±1 ppm (VCTCXO)",
+    "duplex": "full",
+    "fpga": "Intel/Altera Cyclone IV EP4CE115 (115 kLE)",
+    "gps": false,
+    "instantaneous_bandwidth": 28,
+    "interface": "USB 3.0",
+    "rf_chipset": "Lime Microsystems LMS6002M",
+    "rx_channels": 1,
+    "sample_rate": 40,
+    "tx_channels": 1,
+    "tx_power": 6
+  },
+  "bladeRF x115 THERMAL": {
+    "adc_dac_resolution_bits": 12,
+    "clock_stability_ppm": "±1 ppm (VCTCXO)",
+    "duplex": "full",
+    "fpga": "Intel/Altera Cyclone IV EP4CE115 (115 kLE), industrial temp grade",
+    "gps": false,
+    "instantaneous_bandwidth": 28,
+    "interface": "USB 3.0",
+    "rf_chipset": "Lime Microsystems LMS6002M",
+    "rx_channels": 1,
+    "sample_rate": 40,
+    "tx_channels": 1,
+    "tx_power": 6
+  },
+  "bladeRF x40": {
+    "adc_dac_resolution_bits": 12,
+    "clock_stability_ppm": "±1 ppm (VCTCXO)",
+    "duplex": "full",
+    "fpga": "Intel/Altera Cyclone IV EP4CE40 (40 kLE)",
+    "gps": false,
+    "instantaneous_bandwidth": 28,
+    "rf_chipset": "Lime Microsystems LMS6002M",
+    "rx_channels": 1,
+    "sample_rate": 40,
+    "tx_channels": 1,
+    "tx_power": 6
+  }
+}

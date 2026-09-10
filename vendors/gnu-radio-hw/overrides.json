@@ -1,0 +1,94 @@
+{
+  "ADALM-Pluto": {
+    "datasheet_url": "https://wiki.analog.com/university/tools/pluto",
+    "purchase_url": "https://www.analog.com/en/resources/evaluation-hardware-and-software/evaluation-boards-kits/adalm-pluto.html"
+  },
+  "AntSDR E200 AD9361": {
+    "datasheet_url": "https://antsdr-doc-en.readthedocs.io/",
+    "price_raw": "US$ 689 - AntSDR E200, AD9361 variant (same list price)",
+    "price_usd_max": 689,
+    "price_usd_min": 689,
+    "purchase_url": "https://www.crowdsupply.com/microphase-technology/antsdr-e200"
+  },
+  "AntSDR E200 AD9363": {
+    "datasheet_url": "https://antsdr-doc-en.readthedocs.io/",
+    "price_raw": "US$ 689 - same board as crowdsupply AntSDR E200",
+    "price_usd_max": 689,
+    "price_usd_min": 689,
+    "purchase_url": "https://www.crowdsupply.com/microphase-technology/antsdr-e200"
+  },
+  "Ettus B205mini": {
+    "datasheet_url": "https://www.ni.com/docs/en-US/bundle/usrp-b205mini-i-specs/page/specs.html",
+    "price_raw": "US$ 1,875 - = Ettus USRP B205mini-i (ettus.com, Sep 2026)",
+    "price_usd_max": 1875,
+    "price_usd_min": 1875,
+    "purchase_url": "https://www.ettus.com/all-products/usrp-b205mini-i/"
+  },
+  "Hack RF One": {
+    "datasheet_url": "https://hackrf.readthedocs.io/",
+    "purchase_url": "https://greatscottgadgets.com/hackrf/"
+  },
+  "HackRF One": {
+    "datasheet_url": "https://hackrf.readthedocs.io/",
+    "purchase_url": "https://greatscottgadgets.com/hackrf/"
+  },
+  "LimeSDR": {
+    "datasheet_url": "https://limemicro.com/boards/limesdr/",
+    "purchase_url": "https://www.crowdsupply.com/lime-micro/limesdr"
+  },
+  "LimeSDR Mini": {
+    "datasheet_url": "https://www.crowdsupply.com/lime-micro/limesdr-mini",
+    "purchase_url": "https://www.crowdsupply.com/lime-micro/limesdr-mini"
+  },
+  "LimeSDR mini 2.0": {
+    "datasheet_url": "https://limemicro.com/sdr/limesdr-mini-2-0/",
+    "purchase_url": "https://www.crowdsupply.com/lime-micro/limesdr-mini-2-0"
+  },
+  "PlutoSDR": {
+    "datasheet_url": "https://wiki.analog.com/university/tools/pluto",
+    "price_raw": "US$ 249 - Analog Devices ADALM-PLUTO list price",
+    "price_usd_max": 249,
+    "price_usd_min": 249,
+    "purchase_url": "https://www.analog.com/en/resources/evaluation-hardware-and-software/evaluation-boards-kits/adalm-pluto.html"
+  },
+  "RTL-SDR": {
+    "datasheet_url": "https://www.rtl-sdr.com/about-rtl-sdr/",
+    "price_raw": "US$ ~30-40 (generic RTL-SDR dongle; RTL-SDR Blog V4 ~US$ 40)",
+    "purchase_url": "https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/"
+  },
+  "RTL-SDR E4000": {
+    "datasheet_url": "https://www.rtl-sdr.com/about-rtl-sdr/",
+    "purchase_url": "https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/"
+  },
+  "RTL-SDR R820T2": {
+    "datasheet_url": "https://www.rtl-sdr.com/about-rtl-sdr/",
+    "purchase_url": "https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/"
+  },
+  "Red Pitaya SDRlab122-16": {
+    "datasheet_url": "https://redpitaya.readthedocs.io/en/latest/developerGuide/hardware/ORIG_GEN/122-16/top.html",
+    "purchase_url": "https://redpitaya.com/product/sdrlab-122-16-standard-kit/",
+    "rf_frequency_range": "300 kHz - 500 MHz RX / 300 kHz - 60 MHz TX",
+    "sample_rate": "122.88 MS/s"
+  },
+  "USRP B2x0": {
+    "datasheet_url": "https://kb.ettus.com/B200/B210",
+    "purchase_url": "https://www.ettus.com/all-products/ub210-kit/"
+  },
+  "XTRX CS": {
+    "availability": "no longer available (replaced by XTRX Pro)",
+    "datasheet_url": "https://xtrx.io/",
+    "purchase_url": "https://www.crowdsupply.com/fairwaves/xtrx"
+  },
+  "XTRX Pro": {
+    "datasheet_url": "https://xtrx.io/",
+    "purchase_url": "https://www.crowdsupply.com/fairwaves/xtrx"
+  },
+  "bladeRF": {
+    "datasheet_url": "https://www.nuand.com/bladeRF-brief.pdf",
+    "purchase_url": "https://www.nuand.com/product/bladerf-x40/"
+  },
+  "bladeRF Micro 2.0": {
+    "datasheet_url": "https://www.nuand.com/bladeRF_2_micro-brief.pdf",
+    "purchase_url": "https://www.nuand.com/product/bladerf-2-0-micro/"
+  }
+}

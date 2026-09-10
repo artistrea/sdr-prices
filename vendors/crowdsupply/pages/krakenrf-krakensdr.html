@@ -1,0 +1,1342 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+  
+  
+    <title>KrakenSDR | Crowd Supply</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="icon" href="/_marvin/images/favicon.ico">
+    <link rel="apple-touch-icon" href="/_marvin/images/crowd-supply-icon.png">
+    <meta name="apple-mobile-web-app-title" content="Crowd Supply">
+    <link rel="me" href="https://hachyderm.io/@crowdsupply">
+    <link href="/_mvnd/assets/mainCss-DOEA3JWi.css" rel="stylesheet" />
+  
+  
+  
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.crowdsupply.com/krakenrf/krakensdr">
+  <meta property="og:description" content="A phase-coherent software-defined radio with five RTL-SDRs">
+  <meta property="og:title" content="KrakenSDR">
+  <meta property="og:site_name" content="Crowd Supply">
+    <meta property="og:image" content="https://www.crowdsupply.com/img/0c8e/ddcf3dff-5c6e-4fed-b342-82714b120c8e_open-graph.jpg">
+    <meta property="og:image:alt" content="KrakenSDR">
+
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@crowd_supply">
+  <meta name="twitter:creator" content="@crowd_supply">
+  <meta name="twitter:title" content="KrakenSDR">
+  <meta name="twitter:description" content="A phase-coherent software-defined radio with five RTL-SDRs">
+    <meta name="twitter:image" content="https://www.crowdsupply.com/img/0c8e/ddcf3dff-5c6e-4fed-b342-82714b120c8e_project-main.jpg">
+    <meta name="twitter:image:alt" content="KrakenSDR">
+
+
+
+</head>
+<body>
+  
+  
+
+  
+    
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-cs">
+    <div class="container-lg">
+      <a class="navbar-brand" href="/">
+        <span class="navbar-logo">Crowd Supply</span>
+      </a>
+      <!--
+      <label for="navbar-toggler-css" class="navbar-toggler">
+        <span class="navbar-toggler-icon"></span>
+      </label>
+      <input type="checkbox" id="navbar-toggler-css">
+      -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-cs-main" aria-controls="navbar-cs-main" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-between" id="navbar-cs-main">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="/browse">Browse</a></li>
+          <li class="nav-item"><a class="nav-link" href="/apply">Apply</a></li>
+          <li class="nav-item"><a class="nav-link" href="/about">About</a></li>
+        </ul>
+
+        <div class="navbar-right d-flex justify-content-end">
+          <form method="GET" action="/search">
+            <input class="form-control mr-sm-2" name="q" type="search" placeholder="Search">
+          </form>
+          <ul class="navbar-nav">
+            <li class="nav-item nav-item-avatar">
+              <a class="nav-link" href="/account">
+                  <img class="img-avatar" src="/_marvin/images/default-avatar.png" alt="Unknown Avatar" width="34" height="34">
+                <span class="nav-label-extra">My Account</span>
+              </a>
+            </li>
+            <li class="nav-item nav-item-cart">
+              <a class="nav-link" href="/cart">
+                <i class="bi bi-cart"></i> <span class="nav-label-extra">Cart</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  
+
+  
+  
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+    
+  <section>
+    <div class="container-lg">
+      
+  <p class="float-end text-end">
+    <i class="bi bi-people-fill"></i>
+    <a href="/krakenrf">KrakenRF</a>
+    <br>
+        <i class="bi bi-tag-fill"></i>
+      <a href="/software-defined-radio">Software Defined Radio</a>
+        <br>
+        <i class="bi bi-tag-fill"></i>
+      <a href="/security-and-privacy">Security &amp; Privacy</a>
+  </p>
+
+      
+  <h1><a href="/krakenrf/krakensdr">KrakenSDR</a></h1>
+  <h3>
+    A phase-coherent software-defined radio with five RTL-SDRs
+</h3>
+
+      <div class="row">
+        <div class="col-xl-8">
+          
+      
+  
+  <div class="ratio ratio-16x9">
+    <iframe src="//player.vimeo.com/video/769457802?title=0&amp;byline=0&amp;portrait=0&amp;api=1" frameborder="0" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+  </div>
+
+
+    
+    
+    <a
+      class="js-carousel-image d-none"
+      href="/img/0c8e/ddcf3dff-5c6e-4fed-b342-82714b120c8e_gallery-lg.jpg"
+      data-thumbnail-path="/img/0c8e/ddcf3dff-5c6e-4fed-b342-82714b120c8e_gallery-thumb.jpg">
+      <img alt="KrakenSDR" height="900" src="/img/0c8e/ddcf3dff-5c6e-4fed-b342-82714b120c8e_aa-md.jpg" width="1600" />
+    </a>
+
+
+
+        </div>
+        <div class="col-xl-4">
+          
+  <div class="row">
+
+      
+  <div class="col-xl-12 col-md-6 mt-md-3 mt-xl-0">
+    
+        
+  <div class="project-stats-tile">
+    <p class="project-pledged">
+      <span><sup>$</sup>1,791,935</span>&nbsp;raised
+    </p>
+    <p class="project-goal">
+      of&nbsp;<span><sup>$</sup>100,000</span>&nbsp;goal
+    </p>
+    <div class="status-bar status-bar-primary">
+      <span class="status-bar-left">
+    1,791<sup>%</sup> Funded!
+</span>
+      <span class="status-bar-right">Order Below</span>
+    </div>
+    <div class="factoids">
+      
+  <div class="fact ">
+      <a href="/krakenrf/krakensdr/updates">
+      <span class="fact-number">25</span><br>
+      <span class="fact-label">updates</span>
+      </a>
+  </div>
+
+      
+    <div class="fact fact-micro">
+        <a href="/krakenrf/krakensdr/crowdfunding">
+      <span class="fact-number">Nov 25 2021</span><br>
+      <span class="fact-label">funded on</span>
+        </a>
+    </div>
+
+      
+  <div class="fact ">
+      <a href="/krakenrf/krakensdr/backers">
+      <span class="fact-number">2,674</span><br>
+      <span class="fact-label">backers</span>
+      </a>
+  </div>
+
+    </div>
+  </div>
+
+      
+  </div>
+
+      
+  <div class="col-xl-12 col-md-6">
+    
+        
+  <div class="text-center mt-3">
+    
+      <p>In stock. Order now, ships within three business days.</p>
+    <h4>
+  
+  
+
+</h4>
+    <p class="mt-3"><a class="btn btn-cta" href="#products">
+  
+    View Purchasing Options
+</a></p>
+  </div>
+
+
+      
+  </div>
+
+
+  </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+    
+    <section class="section-bordered section-user-interactions">
+      <div class="container container-narrow">
+        
+    <h4>Recent Updates</h4>
+    <ul class="list-unstyled">
+        <li class="mb-1 mt-1">
+          
+    <span class="badge badge-calendar bg-secondary float-end">Aug 12, 2026</span>
+
+          <a href="/krakenrf/krakensdr/updates/new-beta-v2-software-announcement">New Beta V2 Software Announcement</a>
+        </li>
+        <li class="mb-1 mt-1">
+          
+    <span class="badge badge-calendar bg-secondary float-end">Jul 26, 2025</span>
+
+          <a href="/krakenrf/krakensdr/updates/announcing-our-upcoming-discovery-drive-campaign">Announcing Our Upcoming Discovery Drive Campaign!</a>
+        </li>
+        <li class="mb-1 mt-1">
+          
+    <span class="badge badge-calendar bg-secondary float-end">Apr 11, 2025</span>
+
+          <a href="/krakenrf/krakensdr/updates/krakensdr-community-and-web-mapper-updates">KrakenSDR Community &amp; Web Mapper Updates</a>
+        </li>
+        <li class="mb-1 mt-1">
+          
+    <span class="badge badge-calendar bg-secondary float-end">Aug 20, 2024</span>
+
+          <a href="/krakenrf/krakensdr/updates/kraken-pro-cloud-mapper-and-other-updates">Kraken Pro Cloud Mapper and Other Updates</a>
+        </li>
+    </ul>
+      <div class="mb-3">
+        <a href="/krakenrf/krakensdr/updates">
+            View all project updates
+        </a>
+      </div>
+
+        
+      <form action="/krakenrf/krakensdr/signup" method="POST">
+          <input class="form-fontrol" id="signup-email" maxlength="320" name="email" placeholder="email@example.com" type="email" />
+          <div class="input-group mb-3">
+            <input class="form-control" id="79370baaa22d04fca3e342dcefa6c125" maxlength="320" name="79370baaa22d04fca3e342dcefa6c125" placeholder="me@example.com" type="email" value="" />
+            <span class="input-group-btn">
+              <button type="submit" class="btn btn-primary">Subscribe</button>
+            </span>
+          </div>
+        Sign up to receive updates.
+      </form>
+
+      </div>
+    </section>
+
+
+  
+
+    
+  <section class="section-markdown">
+      <h2 id="krakensdr-is-a-software-defined-coherently-operated-five-rx-channel-radio-based-on-rtl-sdr">KrakenSDR is a Software-Defined, Coherently Operated, Five-RX-Channel Radio Based on RTL-SDR</h2><p>A coherent radio allows for very interesting applications, such as radio direction finding, and beamforming. Some use cases include:</p>
+<ul>
+<li>Physically locating an unknown transmitter of interest (e.g. illegal or interfering broadcasts, noise transmissions, or just as a curiosity)</li>
+<li>HAM radio experiments such as radio fox hunts or  monitoring repeater abuse</li>
+<li>Tracking assets, wildlife, or domestic animals outside of network coverage through the use of low power beacons</li>
+<li>Locating emergency beacons for search-and-rescue teams</li>
+<li>Locating lost ships via VHF radio</li>
+<li>Beamforming</li>
+<li>Interferometry for radio astronomy</li>
+</ul>
+
+
+
+<div class="image-single image-single-normal">
+  <div class="image-single-inner image-single-inner-h">
+      
+    <a
+      class="js-carousel-image "
+      href="/img/2b3e/ba864f2f-2e62-4761-9473-05bb9fc32b3e_gallery-lg.jpg"
+      data-thumbnail-path="/img/2b3e/ba864f2f-2e62-4761-9473-05bb9fc32b3e_gallery-thumb.jpg">
+      <img alt="KrakenSDR" src="/img/2b3e/ba864f2f-2e62-4761-9473-05bb9fc32b3e_md-xl.jpg" width="1600" />
+    </a>
+
+  </div>
+</div>
+<h2 id="krakensdr-is-kerberossdr">KrakenSDR is KerberosSDR++</h2><p>The previous version of KrakenSDR was known as KerberosSDR, which we successfully crowdfunded on <a href="https://www.indiegogo.com/projects/kerberossdr-4x-coherent-rtl-sdr#/">Indiegogo</a>. KrakenSDR improves upon KerberosSDR in several important respects:</p>
+<ul>
+<li><strong>Automatic calibration hardware.</strong> It is no longer necessary to  manually disconnect antennas during calibration. It all happens automatically when you change frequency. This will allow for KrakenSDR stations to be remotely operated.</li>
+<li><strong>Five channels.</strong> KrakenSDR has five channels instead of four, which greatly improves-direction finding accuracy.</li>
+<li><strong>Low-noise design.</strong> KrakenSDR has a cleaner spectrum with much less internal noise than KerberosSDR.</li>
+<li><strong>USB Type-C ports and rugged, CNC-milled enclosure.</strong> KrakenSDR is built for high reliability in the field.</li>
+<li><strong>Interface with external devices.</strong> Bias tees on all ports allow for LNAs and other devices to be powered easily.</li>
+<li><strong>Improved DAQ, DSP, and GUI software.</strong> Built on the foundation of the KerberosSDR software, the KrakenSDR software adds auto-calibration, tracking of intermittent signals, greater stability, arbitrary processing-block sizes, and a new web-based GUI.</li>
+<li><strong>Software upgrades.</strong> Improvements to existing companion software and plans for new companion software.</li>
+<li><strong>Custom Android app</strong> Custom Android app that can automatically determine the location of a transmitter and provide automatic turn-by-turn navigation to the transmitter location.</li>
+</ul>
+
+
+
+<div class="image-single image-single-normal">
+  <div class="image-single-inner image-single-inner-h">
+      
+    <a
+      class="js-carousel-image "
+      href="/img/6b83/7b60a87d-4536-45dd-af6e-7c0ca38e6b83_gallery-lg.jpg"
+      data-thumbnail-path="/img/6b83/7b60a87d-4536-45dd-af6e-7c0ca38e6b83_gallery-thumb.jpg">
+      <img alt="" src="/img/6b83/7b60a87d-4536-45dd-af6e-7c0ca38e6b83_md-xl.jpg" width="1600" />
+    </a>
+
+  </div>
+</div>
+<h2 id="features-specifications">Features &amp; Specifications</h2><ul>
+<li>Five-channel, coherent-capable RTL-SDR, all clocked to a single local oscillator</li>
+<li>Built-in automatic coherence synchronization hardware</li>
+<li>Automatic coherence synchronization and management via provided Linux software</li>
+<li>24 MHz to 1766 MHz tuning Range (standard R820T2 RTL-SDR range, and possibly higher with hacked drivers)</li>
+<li>4.5 V bias tee on each port</li>
+<li>Core DAQ and DSP software is open source and designed to run on a Raspberry Pi 4 (see links below)</li>
+<li>Direction-finding software for Android (free for non-commercial use)</li>
+<li>Custom antenna set available</li>
+</ul>
+<h2 id="what-do-you-need-to-get-started">What Do You Need to Get Started?</h2><p>You will need KrakenSDR, a USB Type-C cable, a 5 V / 2.4 A+ USB Type-C power supply, and antennas—such as our magnetic whip antenna set—that are appropriate for your application.</p>
+<p>For computing we recommend a Raspberry Pi 4, for which we have a ready-to-use SD card image. To get the most out of the direction finding feautre, you will want an Android phone or tablet with mobile-hotspot capabilities, GPS, and a compass, ideally produced within the last three to four years.</p>
+
+
+
+<div class="image-single image-single-normal">
+  <div class="image-single-inner image-single-inner-h">
+      
+    <a
+      class="js-carousel-image "
+      href="/img/06b3/b944042f-4928-492c-ab60-d4244bde06b3_gallery-lg.jpg"
+      data-thumbnail-path="/img/06b3/b944042f-4928-492c-ab60-d4244bde06b3_gallery-thumb.jpg">
+      <img alt="" src="/img/06b3/b944042f-4928-492c-ab60-d4244bde06b3_md-xl.jpg" width="1600" />
+    </a>
+
+  </div>
+</div>
+<h2 id="how-krakensdr-works">How KrakenSDR Works</h2><p>KrakenSDR makes use of five custom RTL-SDR circuits consisting of R820T2 and RTL2832U chips. The RTL-SDR is a well-known, low-cost software-defined radio (SDR), but throw five units together and using them on the same PC will not make them &quot;phase coherent;&quot; each one will receive signals at a slightly different phase offset from the others. This makes it impossible to achieve any sort of precision when measuring relationships between signals that arrive at different antennas.</p>
+<p>To achieve phase coherence, KrakenSDR drives all five RTL-SDR radios with a single clock source, and contains internal calibration hardware to allow the phase relationship between channels to be measured precisely and corrected for in software. Additionally, the overall design of KrakenSDR works to ensure phase stability, with care taken in the areas of heat management, driver configuration, power supply, and external-interference mitigation.</p>
+
+
+
+<div class="image-single image-single-normal">
+  <div class="image-single-inner image-single-inner-h">
+      
+    <a
+      class="js-carousel-image "
+      href="/img/9130/4213cc4d-174d-4c38-987c-f561997b9130_gallery-lg.jpg"
+      data-thumbnail-path="/img/9130/4213cc4d-174d-4c38-987c-f561997b9130_gallery-thumb.jpg">
+      <img alt="" src="/img/9130/4213cc4d-174d-4c38-987c-f561997b9130_md-xl.jpg" width="1600" />
+    </a>
+
+  </div>
+</div>
+<div class="table-responsive">
+<table class="table table-markdown">
+<thead>
+<tr>
+<th ></th><th ></th><th ></th></tr>
+</thead>
+<tbody>
+<tr>
+<td ><strong>1.</strong> SMA Antenna inputs</td><td ><strong>5.</strong> R820T2 tuner</td><td ><strong>9.</strong> Individual tuner on/off DIP switched</td></tr>
+<tr>
+<td ><strong>2.</strong> Bias Tee</td><td ><strong>6.</strong> RTL2832U ADC</td><td ><strong>10.</strong> USB Type-C DATA</td></tr>
+<tr>
+<td ><strong>3.</strong> ESD protection</td><td ><strong>7.</strong> Noise source</td><td ><strong>11.</strong> USB Type-C PWR</td></tr>
+<tr>
+<td ><strong>4.</strong> Noise calibration switches</td><td ><strong>8.</strong> USB Hub</td><td ></td></tr>
+</tbody>
+
+</table>
+</div><h2 id="krakensdr-software">KrakenSDR Software</h2><p>Our coherent SDR software is based on three important factors:</p>
+<ul>
+<li><strong>Open source</strong> We provide open source code for the Data Acquisition (DAQ) software used to ingest RF data from all five antenna inputs, automatically calibrate and achieve phase coherence via the switches and noise source, and provide coherent samples for the next layer. This DAQ code typically runs on a Pi 4, or similar single board computer (SBC), but can also run on a Linux PC.</li>
+<li><strong>DSP code for specific use cases</strong> Our open source DSP code supports radio direction finding. That code implements direction-finding algorithms such as MUSIC, which can also run on the same Pi 4 or PC as the DAQ code.</li>
+<li><strong>Application layer</strong> We make use of the data coming out of the DSP layer by plotting and logging it. Generally, programs in this layer run on a separate machine. For direction finding, we are providing a free Android app for mapping, logging data, and automatically estimating the transmitter location.</li>
+</ul>
+<h2 id="krakensdr-web-interface">KrakenSDR Web Interface</h2><p>The new KrakenSDR software comes with an easy-to-use web interface for setting up direction finding parameters. With this interface it is possible to set the frequency, gains, VFOs, and other advanced settings. You can also monitor the live-spectrum view and graphs of output from the direction-finding algorithm.</p>
+
+
+
+<div class="image-single image-single-normal">
+  <div class="image-single-inner image-single-inner-h">
+      
+    <a
+      class="js-carousel-image "
+      href="/img/7388/38003a07-b167-4f93-8f1c-4b1e61967388_gallery-lg.jpg"
+      data-thumbnail-path="/img/7388/38003a07-b167-4f93-8f1c-4b1e61967388_gallery-thumb.jpg">
+      <img alt="" src="/img/7388/38003a07-b167-4f93-8f1c-4b1e61967388_md-xl.jpg" width="1600" />
+    </a>
+
+  </div>
+</div>
+
+
+
+<div class="image-single image-single-normal">
+  <div class="image-single-inner image-single-inner-h">
+      
+    <a
+      class="js-carousel-image "
+      href="/img/d625/9f83d498-153f-4641-8c35-e33ac9b1d625_gallery-lg.jpg"
+      data-thumbnail-path="/img/d625/9f83d498-153f-4641-8c35-e33ac9b1d625_gallery-thumb.jpg">
+      <img alt="" src="/img/d625/9f83d498-153f-4641-8c35-e33ac9b1d625_md-xl.jpg" width="1600" />
+    </a>
+
+  </div>
+</div>
+
+
+
+<div class="image-single image-single-normal">
+  <div class="image-single-inner image-single-inner-h">
+      
+    <a
+      class="js-carousel-image "
+      href="/img/c758/64efde2c-3ad2-4343-a8c6-75a6682cc758_gallery-lg.jpg"
+      data-thumbnail-path="/img/c758/64efde2c-3ad2-4343-a8c6-75a6682cc758_gallery-thumb.jpg">
+      <img alt="" src="/img/c758/64efde2c-3ad2-4343-a8c6-75a6682cc758_md-xl.jpg" width="1600" />
+    </a>
+
+  </div>
+</div>
+
+
+
+<div class="image-single image-single-normal">
+  <div class="image-single-inner image-single-inner-h">
+      
+    <a
+      class="js-carousel-image "
+      href="/img/95db/26399887-3466-4f08-ba2e-5ce11ebd95db_gallery-lg.jpg"
+      data-thumbnail-path="/img/95db/26399887-3466-4f08-ba2e-5ce11ebd95db_gallery-thumb.jpg">
+      <img alt="" src="/img/95db/26399887-3466-4f08-ba2e-5ce11ebd95db_md-xl.jpg" width="1600" />
+    </a>
+
+  </div>
+</div>
+<h2 id="custom-krakensdr-android-app">Custom KrakenSDR Android App</h2><p>In addition to the web interface, we have developed a companion radio-direction finding Android app that can be used to automatically determine the location of a transmitter. Since a typical Android phone has capabilities that include necessary sensors and software like GPS, compass, mobile data, and mapping, we have made use of those features to create an affordable radio direction finding system.</p>
+<p>An example scenario might see our 5x magnet mount antenna arrays mounted on the roof of a car, with KrakenSDR, a Raspberry Pi 4, and an Android phone inside the vehicle cabin. As the operator drives, the KrakenSDR software will constantly provide bearings relative to the antenna array. The Android app receives these bearings via Wi-Fi and adjusts them for the direction of movement determined via the Android phone&#8217;s GPS sensor, resulting in an automatic and accurate calculation of the map bearing towards the transmitter for that particular location. The app then logs this data and plots it on a map grid, which is used to automatically determine where the bearings intersect. Generally it will only take a few minutes of driving to accurately locate a transmitter with a strong continuous signal.</p>
+<p>The app then goes a step further and provides automatic turn-by-turn navigation that will lead you to the transmitter without needing to take your eyes off the road! These are features that we&#8217;ve only seen before in high end direction finders that most potential users would find prohibitively expensive.</p>
+<p>The app is free to download for KrakenSDR backers (and backers of our previous KerberosSDR product)!</p>
+
+
+
+<div class="image-single image-single-small">
+  <div class="image-single-inner image-single-inner-v">
+      
+    <a
+      class="js-carousel-image "
+      href="/img/1759/aba4133f-d276-470f-9db1-4c0801ed1759_gallery-lg.jpg"
+      data-thumbnail-path="/img/1759/aba4133f-d276-470f-9db1-4c0801ed1759_gallery-thumb.jpg">
+      <img alt="" src="/img/1759/aba4133f-d276-470f-9db1-4c0801ed1759_md-xl.jpg" width="1600" />
+    </a>
+
+  </div>
+</div>
+<h2 id="automatic-phase-calibration">Automatic Phase Calibration</h2><div class="markdown-video-embed">
+  <div class="ratio ratio-16x9">
+    <iframe src="https://www.youtube.com/embed/WvTVlVq8PdM?start=&end=&autoplay=0&mute=0&playsinline=0&fs=1&disablekb=0&controls=1&rel=0&modestbranding=1" frameborder="0" allow="encrypted-media" allowfullscreen></iframe>
+  </div>
+</div>
+<p>Then new onboard switched-noise source hardware in KrakenSDR means that phase calibration with the noise source is now entirely automatic. So, unlike with KerberosSDR, changing the frequency or gain in the GUI does not require disconnecting antennas to manually recalibrate – <em>it just works</em>.</p>
+<h2 id="radio-direction-finding">Radio Direction Finding</h2><div class="markdown-video-embed">
+  <div class="ratio ratio-16x9">
+    <iframe src="https://www.youtube.com/embed/OY16y1Rl86g?start=&end=&autoplay=0&mute=0&playsinline=0&fs=1&disablekb=0&controls=1&rel=0&modestbranding=1" frameborder="0" allow="encrypted-media" allowfullscreen></iframe>
+  </div>
+</div>
+<p>Radio Direction Finding (RDF) refers to any technique used to determine the directional bearing toward an RF transmitter.</p>
+<p>The simplest method is to use an antenna that only receives signals from the direction in which it is pointed, then manually sweeping through 360 degrees to identify the bearing angle that receives the strongest signal. You could then do this from multiple locations and make note of where your bearings intersect. Unfortunately, this &quot;simple&quot; method requires a tuned directional antenna and a manual, error-prone process.</p>
+<p>There are other techniques as well, such as pseudo-Doppler and Watson-Watt. However, as KrakenSDR is a coherent SDR, we are able to use one of the more advanced techniques known as <strong>correlative interferometry</strong>, which makes use of phase information found in an antenna array spaced out in some known pattern.</p>
+<p>Running that information through an algorithm like MUSIC produces a bearing toward the transmitter direction. KrakenSDR also receives signal data from the full 360-degrees around its antenna array, which gives it a better &quot;picture&quot; of multi-path environments that occur when a radio signal bounces off objects like buildings and hills. Multi-path environments can make it seem like a signal originated from an object that merely reflected it. By taking readings from multiple locations, we can mitigate the multi-path problem.</p>
+
+
+
+<div class="image-single image-single-normal">
+  <div class="image-single-inner image-single-inner-v">
+      
+    <a
+      class="js-carousel-image "
+      href="/img/80f5/82dd3175-44e8-4547-8c25-1686809a80f5_gallery-lg.jpg"
+      data-thumbnail-path="/img/80f5/82dd3175-44e8-4547-8c25-1686809a80f5_gallery-thumb.jpg">
+      <img alt="" src="/img/80f5/82dd3175-44e8-4547-8c25-1686809a80f5_md-xl.jpg" width="1600" />
+    </a>
+
+      <div class="markdown-caption mb-3">Click to Expand</div>
+  </div>
+</div>
+<h2 id="antennas">Antennas</h2><p>To work as a radio direction finder, KrakenSDR needs five antennas.  In order to detect signals from 360 degrees, you will need a circular array of omnidirectional antennas such as whips or dipoles. So, to go along with the release of KrakenSDR, we are offering an optional set of five magnetic whip antennas that you can mount, for example, on the roof of your car.</p>
+
+
+
+<div class="image-single image-single-normal">
+  <div class="image-single-inner image-single-inner-v">
+      
+    <a
+      class="js-carousel-image "
+      href="/img/544c/8f183ce5-db73-4511-bf5a-24de014e544c_gallery-lg.jpg"
+      data-thumbnail-path="/img/544c/8f183ce5-db73-4511-bf5a-24de014e544c_gallery-thumb.jpg">
+      <img alt="" src="/img/544c/8f183ce5-db73-4511-bf5a-24de014e544c_md-xl.jpg" width="1600" />
+    </a>
+
+  </div>
+</div>
+<p>We have also worked with the US-based company, Arrow Antennas, who have <a href="https://www.arrowantennas.com/arrowii/krsdr.html">produced a five-element dipole array</a> for KrakenSDR that is great for use in fixed sites (on the roof of a house, for example). This antenna has been used in all of our fixed-site experiments, and you can see it in some of <a href="https://www.youtube.com/channel/UCnlr76XvIvTMd8mpChHedOw/featured">our YouTube videos</a>. It works extremely well! (The image below shows a prototype. The final version may look slightly different.) If you order this antenna make sure you also order a <a href="https://www.arrowantennas.com/main/bncpatch.html">set of 5 BNC to SMA cables</a> to connect them to the KrakenSDR.</p>
+
+
+
+<div class="image-single image-single-normal">
+  <div class="image-single-inner image-single-inner-h">
+      
+    <a
+      class="js-carousel-image "
+      href="/img/e184/ec0bf815-eed3-4eff-a469-eaccdc13e184_gallery-lg.jpg"
+      data-thumbnail-path="/img/e184/ec0bf815-eed3-4eff-a469-eaccdc13e184_gallery-thumb.jpg">
+      <img alt="" src="/img/e184/ec0bf815-eed3-4eff-a469-eaccdc13e184_md-xl.jpg" width="1600" />
+    </a>
+
+  </div>
+</div>
+<h2 id="standard-five-channel-receiver">Standard Five-Channel Receiver</h2><p>If you are not interested in coherent applications, it is also possible to use KrakenSDR as five separate RTL-SDR receivers. An example use-case might be setting up a multi-purpose airband monitor. One channel monitors the VHF airband, one monitors ACARS/VDL2, one monitors ADS-B, and another monitors satellite AERO by powering an active L-Band patch antenna via the bias tee. (And that still leaves one receiver left over for some other application!) As KrakenSDR is based on RTL-SDR, the installation procedure for non-coherent use cases is exactly the same as for RTL-SDR, and it can be used with the standard RTL-SDR drivers.</p>
+<h2 id="comparisons">Comparisons</h2><div class="table-responsive">
+<table class="table table-markdown">
+<thead>
+<tr>
+<th ></th><th >KrakenSDR</th><th ><a href="https://www.indiegogo.com/projects/kerberossdr-4x-coherent-rtl-sdr#/">KerberosSDR</a></th><th ><a href="https://www.rohde-schwarz.com/nl/products/aerospace-defense-security/handheld/rs-pr200-portable-monitoring-receiver_63493-594881.html">R&amp;S®DDF007 / PR200</a></th><th ><a href="http://www.paluidsprekers.nl/pa8w/index.html">PA8W RDF41/42/43</a></th><th ><a href="https://epiqsolutions.com/rf-transceiver/sidekiq-x4/">Epiq Sidekiq X4</a></th></tr>
+</thead>
+<tbody>
+<tr>
+<td class="table-active"><strong>Manufacturer</strong> </td><td class="table-active">KrakenRF, Inc </td><td class="table-active">KrakenRF, Inc </td><td class="table-active">Rhode&amp;Schwarz   </td><td class="table-active">PA8W </td><td class="table-active">Epiq     </td></tr>
+<tr>
+<td class="table-active"><strong>Bandwidth</strong> </td><td class="table-active">2.56 MHz </td><td class="table-active">2.56 MHz </td><td class="table-active">40 MHz </td><td class="table-active">Unknown </td><td class="table-active">200 MHz </td></tr>
+<tr>
+<td class="table-active"><strong>Enclosure Type</strong> </td><td class="table-active">Heavy-duty CNC aluminum </td><td class="table-active">Aluminum </td><td class="table-active">Portable carry </td><td class="table-active">None / Aluminum </td><td class="table-active">Aluminum </td></tr>
+<tr>
+<td ><strong>RX Channels</strong></td><td class="table-success">5 </td><td class="table-warning">4 </td><td class="table-success">5 </td><td class="table-danger">1-CH 4 Antennas </td><td class="table-warning">4 </td></tr>
+<tr>
+<td ><strong>Frequency Range</strong></td><td class="table-warning">24 - 1766 MHz </td><td class="table-warning">24 - 1766 MHz </td><td class="table-success">20 - 8000 MHz  </td><td class="table-warning">27-2000 MHz </td><td class="table-success">1-6000 MHz </td></tr>
+<tr>
+<td ><strong>Size (cm)</strong></td><td class="table-success">16 x 12 x 2 cm </td><td class="table-success">13 x 9 x 3.5 cm </td><td class="table-warning">19.2 x 32 x 6.2 cm </td><td class="table-active">Unknown </td><td class="table-active">Unknown </td></tr>
+<tr>
+<td ><strong>Software</strong></td><td class="table-success">Free for DFing + more on the way </td><td class="table-success">Free for DFing </td><td class="table-danger">R&amp;S add-on required (expensive!) </td><td class="table-warning">RDF Mapper required ($40) </td><td class="table-danger">Custom Development Required </td></tr>
+<tr>
+<td ><strong>Direction-Finding Method</strong></td><td class="table-success">Correlative interferometry  </td><td class="table-success">Correlative interferometry  </td><td class="table-success">Correlative interferometry     </td><td class="table-warning">Pseudo-Doppler </td><td class="table-success">Correlative interferometry    </td></tr>
+<tr>
+<td ><strong>Direction-Finding Software</strong></td><td class="table-success">Free license for our upgraded app (Android), RDF Mapper (PC) </td><td class="table-warning">Older, free version of our app (Android), RDF Mapper (PC)  </td><td class="table-warning">R&amp;S software required </td><td class="table-warning">RDF Mapper (PC), MapApp (Android) </td><td class="table-danger">Custom development required </td></tr>
+<tr>
+<td ><strong>General SDR/Specan Use?</strong></td><td class="table-success">General 5-ch RX </td><td class="table-warning">General 4-ch RX </td><td class="table-danger">Spectrum analysis only </td><td class="table-danger">No    </td><td class="table-warning">General 4-ch RX </td></tr>
+<tr>
+<td ><strong>Radio Direction Finding</strong></td><td class="table-success">Yes </td><td class="table-success">Yes </td><td class="table-success">Yes </td><td class="table-success">Yes </td><td class="table-success">Yes </td></tr>
+<tr>
+<td ><strong>Beamforming &amp; Interferometry?</strong></td><td class="table-success">Yes </td><td class="table-warning">Yes </td><td class="table-danger">No </td><td class="table-danger">No    </td><td class="table-warning">Yes - requires custom code </td></tr>
+<tr>
+<td ><strong>Open Source</strong></td><td class="table-success">Core SW </td><td class="table-success">Core SW </td><td class="table-danger">No </td><td class="table-danger">No </td><td class="table-danger">No (API license required) </td></tr>
+<tr>
+<td ><strong>Lifecycle</strong></td><td class="table-success">Active </td><td class="table-danger">EoL </td><td class="table-success">Active </td><td class="table-success">Active </td><td class="table-success">Active </td></tr>
+</tbody>
+
+</table>
+</div><h2 id="krakensdr-vs-diy">KrakenSDR vs DIY</h2><p>KrakenSDR integrates the equivalent of five RTL-SDRs plus a range of supporting hardware. You could, in theory, build a comparable system, in which case you would need the following:</p>
+<div class="table-responsive">
+<table class="table table-markdown">
+<thead>
+<tr>
+<th >Qty</th><th >Part</th><th >Approximate Extended Price</th></tr>
+</thead>
+<tbody>
+<tr>
+<td >5</td><td >RTL-SDR</td><td >$150</td></tr>
+<tr>
+<td >1</td><td >Wideband noise source w/ power Supply</td><td >$30</td></tr>
+<tr>
+<td >5</td><td >RF switching circuits</td><td >$50</td></tr>
+<tr>
+<td >1</td><td >Five-way signal splitter</td><td >$10</td></tr>
+<tr>
+<td >6</td><td >Coax noise source pigtail &amp; adapter</td><td >$15</td></tr>
+<tr>
+<td >1</td><td >Powered five-port USB hub</td><td >$25</td></tr>
+<tr>
+<td >1</td><td >Aluminum project box</td><td >$30</td></tr>
+<tr>
+<td >1</td><td >Heatsinks</td><td >$10</td></tr>
+<tr>
+<td >1</td><td >Noise source GPIO power relay/switch</td><td >$5</td></tr>
+<tr>
+<td >1</td><td >Android app license</td><td >$50</td></tr>
+<tr>
+<td ><em>lots</em></td><td >Free time</td><td >priceless</td></tr>
+<tr>
+<td ></td><td ><strong>Total</strong></td><td ><strong>$375 + free time</strong></td></tr>
+</tbody>
+
+</table>
+</div><h2 id="comparison-discussion">Comparison Discussion</h2><p>KrakenSDR is enabling high-end radio direction finding features such as automatic mapping and localization of the transmitter. When KrakenSDR is used together with the Android app there is no need to stop and manually take readings, and the system will automatically calculate the most likely transmitter location based on the data received. As far as we&#8217;re aware, such functionality was previously available only in professional military, government, and commercial gear priced in the hundreds-of-thousands-of-dollars range. Compare <a href="https://www.youtube.com/watch?v=IIH9OiLGN2g&amp;ab_channel=%EC%8B%AC%ED%9A%A8%EC%A4%80">this video of the $150k+ Rhode &amp; Shwarz solution</a> with <a href="https://www.youtube.com/watch?v=OY16y1Rl86g">this video of our Android-based solution</a> to see how similar they are in terms of capabiity.</p>
+<p>Various DIY and amateur radio focused pseudo-Doppler systems, such as the PA8W, have existed for many years now. In order to generate a pseudo-Doppler signal, these systems require special antenna arrays with built-in rapid-switching hardware. Unfortunately, this rapid switching can introduce distortion, generate interference, and limit the receiver&#8217;s ability to locate noisy, intermittent, and wideband signals. In addition to rapid-switching antennas and pseudo-Doppler-processing hardware, these solutions also require that you provide your own radio hardware at additional cost.</p>
+<p>There are also various lab-grade multi-channel coherent SDR receivers on the market, but most of them cost at least $10k. An example is the Epiq Sidekiq x4. These high-end coherent SDRs have the advantage that they are naturally coherent, meaning that software based calibration of the samples and phase is not required. They can also transmit. The disadvantages—apart from cost—are that they rarely provide a ready-to-use coherent setup or software out of the box. That, or they require a costly API subscription to use. These high-end products are great for high-level research, but they certainly are not affordable for most of us.</p>
+<p>Finally, because KrakenSDR is based on RTL-SDR, it is possible to build your own coherent system, just like KrakenSDR, using five RTL-SDRs and various other hardware. In fact, seeing others do this in the past was exactly what inspired us to design and build KrakenSDR! By the time you obtained all of the necessary components, however, we think you&#8217;d find that you&#8217;d come pretty close to, or even exceeded, the price of KrakenSDR. And that doesn&#8217;t include the research, assembly, and testing time necessary to build a system like this from scratch. Having said all that, we are nonetheless publishing our DAQ + DSP code as open source software for KrakenSDR and DIY users alike. We make a point of reinvesting in this community by continually improving our open source software and by building new tools that lower the barrier for novel use cases. However, due to ongoing costs related to MapBox usage fees and server costs mean that our application layer software like our Android App stay closed source, and that we may need to charge a fee for future optional feaures like cloud based networking of KrakenSDRs.</p>
+<h2 id="ongoing-work">Ongoing Work</h2><h4 id="daq-direction-of-arrival-doa-radio-direction-finding">DAQ &amp; direction of arrival (DOA / radio direction finding)</h4><p>Our core direction finding software and Android App are complete. In the future we are looking at adding features like wideband scanning. This will allow users to scan for signals of interest over a wider bandwidth, at the expense of dwell time.</p>
+<h4 id="beamforming-interferometry">Beamforming &amp; interferometry</h4><p>We have created a GNU Radio source block for KrakenSDR. We believe this should open the door up for amateur radio astronomers to create interferometers. This is the ability to combine multiple small hydrogen line dishes, spread out over several meters of area which would  result in a much greater radio imaging resolution without the need to deal with a single huge dish.</p>
+<p>If any amateur radio astronomers have set up interferometers please feel free to share your work.</p>
+<h4 id="cloud-based-direction-finding-mapping-software">Cloud-based direction finding mapping software</h4><p>We are close to releasing our cloud based mapping software and expect to have an alpha or beta out before the end of 2022. This will allow multiple geographically distributed KrakenSDRs to upload their bearing data onto a central server for combined plotting, and intersection determination.</p>
+<p>In the future the cloud software will also do things like provide multiple days of logs, the ability to scrub through time to track historical moving objects, and in the future even log audio based on location and differentiate between individual radio users. The list of use cases for this might include:</p>
+<ul>
+<li>Helping coast guards locate distressed marine pleasure-crafts, which typically do not have AIS, via their VHF radios</li>
+<li>Locating beacons for animal, wildlife, or asset tracking</li>
+<li>Monitoring for illegal or interfering transmissions</li>
+<li>Keeping track of a radio enabled fleet</li>
+</ul>
+<h4 id="research-into-field-applications">Research into field applications</h4><p>One example we hope to test is the operation of KrakenSDR on a drone. With a line of sight from up in the sky, it should take very little time to locate a transmitter. Another interesting application might be the combination of KrakenSDR, a patch-antenna array, and augmented reality to give users the super-power of being able to &quot;see&quot; RF.</p>
+<h4 id="future-products">Future Products</h4><p>We are developing multiple related physical products such as a small long life beacon for asset and animal tracking, various fix size PCB antenna arrays, an all-in-one unit including compute, KrakenSDR and antenna array, a coherent downconverter for use with frequencies above the top range of the KrakenSDR, and other direction finding hardware using other techniques such as Yagi based and TDoA based.</p>
+<h2 id="support-documentation">Support &amp; Documentation</h2><ul>
+<li><a href="https://github.com/krakenrf/krakensdr_docs/wiki">Wiki &amp; Quick Start Guide</a></li>
+<li><a href="https://github.com/krakenrf/heimdall_daq_fw/">KrakenSDR DAQ firmware</a></li>
+<li><a href="https://github.com/krakenrf/krakensdr_doa">KrakenSDR Direction Finding DSP Software</a></li>
+<li><a href="https://github.com/krakenrf/gr-krakensdr">KrakenSDR GNU Radio Source &amp; Examples</a></li>
+</ul>
+
+  </section>
+
+    
+  
+
+    
+    <section id="press">
+      <div class="container container-narrow">
+        <h1 class="mb-3">In the Press</h1>
+          
+      <hr>
+    <div class="row">
+        
+  <div class="col-3 project-press-mention-compact">
+      <a href="https://www.comunicacionesinalambricashoy.com/krakensdr-radio-definida-por-software-de-fase-coherente-con-cinco-rtl-sdr/"><img alt="" height="75" src="/img/3233/f99fc0df-776f-4533-bae8-badbddcc3233_press-logo.png" title="comunicacionesinalambricashoy: Con diseño de bajo ruido, esta radio definida por software de fase coherente KrakenSDR con cinco RTL-SDR aporta numerosas ventajas en múltiples aplicaciones." width="150" /></a>
+  </div>
+
+        
+  <div class="col-3 project-press-mention-compact">
+      <a href="https://www.rtl-sdr.com/a-physical-led-vehicle-hud-for-kerberossdr-radio-fox-hunting/"><img alt="" height="75" src="/img/28ce/5fb7b58f-7f09-40a1-abdd-029414e328ce_press-logo.png" title="RTL-SDR: A PHYSICAL LED VEHICLE HUD FOR KERBEROSSDR RADIO FOX HUNTING" width="150" /></a>
+  </div>
+
+        
+  <div class="col-3 project-press-mention-compact">
+      <a href="https://www.youtube.com/watch?v=gps0pCxGxUA&amp;t=1260s"><img alt="Linux in the Ham Shack logo" height="75" src="/img/559e/3dfca282-babc-4ee3-bc8d-3e8d869c559e_press-logo.png" title="Linux in the Ham Shack: Hello and welcome to the 438th episode of Linux in the Ham Shack." width="150" /></a>
+  </div>
+
+        
+  <div class="col-3 project-press-mention-compact">
+      <a href="https://www.cnx-software.com/2022/01/31/krakensdr-is-a-5-channel-software-defined-radio-based-on-rtl-sdr/"><img alt="CNXSoft Logo" height="75" src="/img/711c/7ecfdc09-2156-4809-ba2b-ddba407c711c_press-logo.png" title="CNX Software: KrakenSDR is a 5-channel software-defined radio based on RTL-SDR" width="150" /></a>
+  </div>
+
+    </div>
+    <div class="row">
+        
+  <div class="col-3 project-press-mention-compact">
+      <a href="https://www.rtl-sdr.com/krakensdr-now-shipped-to-the-majority-of-crowd-supply-backers/"><img alt="" height="75" src="/img/28ce/5fb7b58f-7f09-40a1-abdd-029414e328ce_press-logo.png" title="RTL-SDR: KrakenSDR Now Shipped to the Majority of Crowd Supply Backers" width="150" /></a>
+  </div>
+
+        
+  <div class="col-3 project-press-mention-compact">
+      <a href="https://www.youtube.com/watch?v=yCU0prz5As4"><img alt="" height="75" src="/img/c337/f43a3295-5f57-4ffe-9db5-9b89b236c337_press-logo.png" title="Frugal Radio: KrakenSDR Unboxing / Prep &amp; Setup device &amp; antennas : Part 1" width="150" /></a>
+  </div>
+
+    </div>
+
+      </div>
+    </section>
+
+
+      
+  <section id="questions">
+    <div class="container container-narrow">
+      <h1 class="mt-3 mb-3">Ask a Question</h1>
+      <div class="question-buttons">
+        <a class="btn btn-default" href="/contact">
+          <i class="bi bi-question-circle-fill"></i><br>
+          Ask Crowd Supply about an order
+        </a>
+        <a class="btn btn-default" href="/krakenrf/krakensdr/ask-question">
+          <i class="bi bi-question-circle-fill"></i><br>
+          Ask KrakenRF a technical question
+        </a>
+        <a class="btn btn-default" href="/field-reports">
+          <i class="bi bi-newspaper"></i><br>
+          Submit a field report about how you used this project
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+      
+  <section id="products" class="section-color section-produced-by">
+    <div class="container">
+      <div class="text-center">
+        <p>Produced by <a href="/krakenrf">KrakenRF</a> in Chicago, IL and Auckland, New Zealand.</p>
+        <p>Sold and shipped by Crowd Supply.</p>
+      </div>
+    </div>
+  </section>
+
+      
+    <section class="section-bordered">
+      <div class="container">
+          
+  <div class="product" id="product-3075">
+    <div class="row">
+      <div class="col-sm-4">
+        <img alt="KrakenSDR" height="900" src="/img/2b3e/ba864f2f-2e62-4761-9473-05bb9fc32b3e_md-fixed-xl.jpg" title="KrakenSDR with Aluminum Case" width="1600" />
+      </div>
+      <div class="col-sm-8">
+        <h3>KrakenSDR with Aluminum Case</h3>
+
+
+        <p>This fully assembled and tested KrakenSDR comes installed in a custom aluminum enclosure and includes a free copy of the KrakenSDR Android app.</p>
+
+        <div class="product-price-row">
+          <span class="product-price">
+  
+  
+  <sup>$</sup><span class="product-price-number">750</span>
+
+</span>
+            <span class="product-shipping">
+              Free US Shipping / $18 Worldwide
+            </span>
+        </div>
+
+        
+    <p class="product-metadata product-stock-status">Orders placed now ship Sep 22, 2026.</p>
+
+
+
+        <form method="POST" action="/cart/add" class="js-product-form" data-path="/product/stock-status">
+          <input name="product_id" type="hidden" value="3075" />
+          <input name="qty" type="hidden" value="1" />
+          
+
+          
+        <button type="submit" class="btn btn-block btn-cta">Pre-order</button>
+
+          
+
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+          
+  <div class="product" id="product-3076">
+    <div class="row">
+      <div class="col-sm-4">
+        <img alt="" height="900" src="/img/544c/8f183ce5-db73-4511-bf5a-24de014e544c_md-fixed-xl.jpg" title="Five Magnet-Mounted Antennas" width="1600" />
+      </div>
+      <div class="col-sm-8">
+        <h3>Five Magnet-Mounted Antennas</h3>
+
+
+        <p>A set of five magnetic, telescopic whip antennas—with 100 MHz to 1 GHz tuning range—that can be used with KrakenSDR for direction finding. The magnets are strong and will be secure on the roof of a moving car. Includes a set of five three-meter, LMR100-equivalent coax cables that have been length matched for better performance.</p>
+
+        <div class="product-price-row">
+          <span class="product-price">
+  
+  
+  <sup>$</sup><span class="product-price-number">259</span>
+
+</span>
+            <span class="product-shipping">
+              $8 US Shipping / $18 Worldwide
+            </span>
+        </div>
+
+        
+    <p class="product-metadata product-stock-status">Orders placed now ship Sep 22, 2026.</p>
+
+
+
+        <form method="POST" action="/cart/add" class="js-product-form" data-path="/product/stock-status">
+          <input name="product_id" type="hidden" value="3076" />
+          <input name="qty" type="hidden" value="1" />
+          
+
+          
+        <button type="submit" class="btn btn-block btn-cta">Pre-order</button>
+
+          
+
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+          
+  <div class="product" id="product-3754">
+    <div class="row">
+      <div class="col-sm-4">
+        <img alt="Raspberry Pi 4 Model B" height="900" src="/img/6403/0fec2219-3a91-4fa4-921e-62b787046403_md-fixed-xl.jpg" title="Raspberry Pi 4 Model B 2 GB" width="1600" />
+      </div>
+      <div class="col-sm-8">
+        <h3>Raspberry Pi 4 Model B 2 GB</h3>
+
+          <p>From the <a href="/raspberry-pi/raspberry-pi-4-model-b">Raspberry Pi 4 Model B</a> project.</p>
+
+        <p>2 GB version of the Raspberry Pi 4 Model B single-board computer, featuring a Broadcom BCM2711 quad-core Cortex-A72 64-bit SoC at 1.8 GHz, 2.4 GHz, and 5 GHz 802.11ac Wi-Fi, two USB 3.0 and two USB 2.0 ports, two micro HDMI ports, and a microSD card slot.</p>
+
+        <div class="product-price-row">
+          <span class="product-price">
+  
+  
+  <sup>$</sup><span class="product-price-number">55</span>
+
+</span>
+            <span class="product-shipping">
+              $8 US Shipping / $18 Worldwide
+            </span>
+        </div>
+
+        
+    <p class="product-metadata product-stock-status">Orders placed now ship Mar 15, 2027.</p>
+
+
+
+        <form method="POST" action="/cart/add" class="js-product-form" data-path="/product/stock-status">
+          <input name="product_id" type="hidden" value="3754" />
+          <input name="qty" type="hidden" value="1" />
+          
+
+          
+      <button type="submit" class="btn btn-block btn-cta">Add to Cart</button>
+
+          
+    <!-- -->
+
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+          
+  <div class="product" id="product-3657">
+    <div class="row">
+      <div class="col-sm-4">
+        <img alt="" height="900" src="/img/5f90/0c132a37-201e-4a25-bd8b-9dca73d45f90_md-fixed-xl.jpg" title="Raspberry Pi 5 Board 8 GB" width="1600" />
+      </div>
+      <div class="col-sm-8">
+        <h3>Raspberry Pi 5 Board 8 GB</h3>
+
+          <p>From the <a href="/raspberry-pi/raspberry-pi-5">Raspberry Pi 5</a> project.</p>
+
+        <p>Raspberry Pi 5 single board computer, with 8 GB of RAM</p>
+
+        <div class="product-price-row">
+          <span class="product-price">
+  
+  
+  <sup>$</sup><span class="product-price-number">175</span>
+
+</span>
+            <span class="product-shipping">
+              $8 US Shipping / $18 Worldwide
+            </span>
+        </div>
+
+        
+      <p class="product-metadata product-stock-status">In stock</p>
+
+
+
+        <form method="POST" action="/cart/add" class="js-product-form" data-path="/product/stock-status">
+          <input name="product_id" type="hidden" value="3657" />
+          <input name="qty" type="hidden" value="1" />
+          
+
+          
+      <button type="submit" class="btn btn-block btn-cta">Add to Cart</button>
+
+          
+    <!-- -->
+
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+          
+  <div class="product" id="product-4054">
+    <div class="row">
+      <div class="col-sm-4">
+        <img alt="" height="900" src="/img/9075/144e0c76-1c6b-4a09-955d-5fdba3dd9075_md-fixed-xl.jpg" title="Raspberry Pi 27 W USB-C Power Supply" width="1600" />
+      </div>
+      <div class="col-sm-8">
+        <h3>Raspberry Pi 27 W USB-C Power Supply</h3>
+
+          <p>From the <a href="/raspberry-pi/raspberry-pi-accessories">Raspberry Pi Accessories</a> project.</p>
+
+        <p>Designed for Raspberry Pi 5, this adapter enables many high-power peripherals, such as hard drives and SSDs, to be connected directly to a Raspberry Pi 5. This adapter is also suitable as a generic 27 W USB Power Delivery (PD) supply, with power profiles for 9 V, 12 V, and 15 V operation. The adapter plugs directly into a wall outlet and has a fixed, 1.2 m USB Type-C cord.</p>
+
+        <div class="product-price-row">
+          <span class="product-price">
+  
+  
+  <sup>$</sup><span class="product-price-number">14</span>
+
+</span>
+            <span class="product-shipping">
+              Free Worldwide Shipping
+            </span>
+        </div>
+
+        
+      <p class="product-metadata product-stock-status">Some variants in stock</p>
+
+
+
+        <form method="POST" action="/cart/add" class="js-product-form" data-path="/product/stock-status">
+          <input name="product_id" type="hidden" value="4054" />
+          <input name="qty" type="hidden" value="1" />
+          
+      <div class="mb-3">
+        <label class="form-label" for="option-1110">Color</label>
+        <select id="option-1110" name="value_ids" class="form-select">
+            <option value="4569" selected>
+            White
+            </option>
+            <option value="4570" >
+            Black
+            </option>
+        </select>
+      </div>
+      <div class="mb-3">
+        <label class="form-label" for="option-1111">Plug Type</label>
+        <select id="option-1111" name="value_ids" class="form-select">
+            <option value="4571" >
+            AU - Australia
+            </option>
+            <option value="4575" >
+            EU - Europe
+            </option>
+            <option value="4572" >
+            IN - India
+            </option>
+            <option value="4573" >
+            UK - United Kingdom
+            </option>
+            <option value="4574" selected>
+            US - United States
+            </option>
+        </select>
+      </div>
+
+          
+      <button type="submit" class="btn btn-block btn-cta">Add to Cart</button>
+
+          
+    <!-- -->
+
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+      </div>
+    </section>
+
+
+    
+  <section class="section-bordered">
+    <div class="container">
+      <h1 id="team" class="mb-4">About the Team</h1>
+      
+  <div class="row mb-4">
+    <div class="col-sm-3 col-organization-logo">
+      
+        <img alt="" height="140" src="/img/fb66/c06f8f30-e518-40a3-8a09-d07b6b86fb66_orig.svg" title="KrakenRF" width="200" />
+    </div>
+    <div class="col-sm-9">
+      <h4>
+          <a href="/krakenrf">KrakenRF</a>
+      </h4>
+      <p>
+  <span class="metadata-with-icon">
+    <i class="bi bi-geo-alt-fill"></i>
+    Chicago, IL and Auckland, New Zealand
+  </span>
+    &nbsp;&middot;&nbsp;
+    
+  <a href="https://krakenrf.com" class="metadata-with-icon">
+    <i class="bi bi-globe"></i>&nbsp;krakenrf.com
+  </a>
+
+</p>
+        <p>KrakenRF Inc produces affordable, powerful, and accessible SDRs.</p>
+    </div>
+  </div>
+
+      
+
+    </div>
+  </section>
+
+    
+  
+    <section class="section-bordered" data-nosnippet>
+      <div class="container">
+        <h1 class="mb-4" id="related">See Also</h1>
+
+          
+  <div class="project-row">
+      
+  
+    <a class="project-tile" data-project-id="5253" href="/anavi-technology/anavi-macro-pad-8" aria-label="ANAVI Macro Pad 8">
+      <img alt="ANAVI Macro Pad 8" height="900" src="/img/07dc/64f86436-4294-4fdf-817f-8e5af93507dc_aa-md.jpg" width="1600" />
+      <div class="project-tile-overview">
+        <h3>ANAVI Macro Pad 8</h3>
+          <p>Open source, programmable, eight-key keypad with backlighting, underlighting, and OLED screen</p>
+      </div>
+
+      
+
+
+      <div class="project-metadata">
+        
+    
+  <div class="stats">
+    <div class="status-bar status-bar-primary">
+      <div>
+    Funded!
+</div>
+        <div>In Stock</div>
+    </div>
+    <div class="factoids">
+      
+  <div class="fact ">
+      <span class="fact-number"><sup>$</sup>15,852</span><br>
+      <span class="fact-label">raised</span>
+  </div>
+
+      
+  <div class="fact ">
+      <span class="fact-number">23</span><br>
+      <span class="fact-label">updates</span>
+  </div>
+
+      
+  <div class="fact ">
+      <span class="fact-number">243</span><br>
+      <span class="fact-label">backers</span>
+  </div>
+
+    </div>
+  </div>
+
+
+      </div>
+    </a>
+
+      
+  
+    <a class="project-tile" data-project-id="4584" href="/soldered/inkplate-6" aria-label="Inkplate 6">
+      <img alt="Inkplate 6" height="900" src="/img/acc3/38b8afae-0b7d-4c72-b254-43c5785eacc3_aa-md.jpg" width="1600" />
+      <div class="project-tile-overview">
+        <h3>Inkplate 6</h3>
+          <p>Versatile, easy-to-use, Wi-Fi-enabled e-paper display</p>
+      </div>
+
+      
+
+
+      <div class="project-metadata">
+        
+    
+  <div class="stats">
+    <div class="status-bar status-bar-primary">
+      <div>
+    1,313<sup>%</sup> Funded!
+</div>
+        <div>In Stock</div>
+    </div>
+    <div class="factoids">
+      
+  <div class="fact fact-small">
+      <span class="fact-number"><sup>$</sup>131,369</span><br>
+      <span class="fact-label">raised</span>
+  </div>
+
+      
+  <div class="fact ">
+      <span class="fact-number">20</span><br>
+      <span class="fact-label">updates</span>
+  </div>
+
+      
+  <div class="fact ">
+      <span class="fact-number">970</span><br>
+      <span class="fact-label">backers</span>
+  </div>
+
+    </div>
+  </div>
+
+
+      </div>
+    </a>
+
+      
+  
+    <a class="project-tile" data-project-id="6438" href="/newae/chipwhisperer-husky" aria-label="ChipWhisperer-Husky">
+      <img alt="ChipWhisperer-Husky" height="900" src="/img/664a/eeb4a6bf-e844-4f20-9ef9-cda676b8664a_aa-md.jpg" width="1600" />
+      <div class="project-tile-overview">
+        <h3>ChipWhisperer-Husky</h3>
+          <p>The power-analysis and fault-injection tool you can hold in your paw
+</p>
+      </div>
+
+      
+      <div class="project-tile-program">
+        Part of <strong>AMD FPGA Playground</strong>
+      </div>
+
+
+      <div class="project-metadata">
+        
+    
+  <div class="stats">
+    <div class="status-bar status-bar-primary">
+      <div>
+    Funded!
+</div>
+        <div>In Stock</div>
+    </div>
+    <div class="factoids">
+      
+  <div class="fact fact-small">
+      <span class="fact-number"><sup>$</sup>538,055</span><br>
+      <span class="fact-label">raised</span>
+  </div>
+
+      
+  <div class="fact ">
+      <span class="fact-number">9</span><br>
+      <span class="fact-label">updates</span>
+  </div>
+
+      
+  <div class="fact ">
+      <span class="fact-number">735</span><br>
+      <span class="fact-label">backers</span>
+  </div>
+
+    </div>
+  </div>
+
+
+      </div>
+    </a>
+
+  </div>
+
+      </div>
+    </section>
+
+
+
+
+
+  
+    
+  <section class="section-color section-email-signup">
+    <div class="container">
+      <h6>Subscribe to the Crowd Supply newsletter, highlighting the latest creators and projects</h6>
+      <form action="/newsletter/signup" method="POST">
+        <input class="form-fontrol" id="signup-email" maxlength="320" name="email" placeholder="email@example.com" type="email" />
+        <div class="input-group">
+          <input class="form-control" id="27a4106bac7af00ccf9b736f3e4d02d4" maxlength="320" name="27a4106bac7af00ccf9b736f3e4d02d4" placeholder="email@example.com" type="email" />
+          <button type="submit" class="btn btn-dark btn-lg">Subscribe</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+    
+  <footer>
+    <div class="container">
+      <div class="pt-4">
+        <div class="row">
+          <div class="col-6 col-md col-footer-company">
+            <h5>Company</h5>
+            <ul class="list-unstyled">
+              <li><a href="/announcements">Announcements</a></li>
+              <li><a href="/contact">Contact</a></li>
+              <li><a href="/security">Security</a></li>
+              <li><a href="/distributors">Distributors</a></li>
+              <li><a href="/events">Events</a></li>
+              <li><a href="/press">In the News</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md col-footer-terms">
+            <h5>Terms</h5>
+            <ul class="list-unstyled">
+              <li><a href="/terms-of-use">Terms of Use</a></li>
+              <li><a href="/shipping">Shipping</a></li>
+              <li><a href="/returns">Returns</a></li>
+              <li><a href="/privacy-policy">Privacy</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md col-footer-nuts">
+            <h5>Nuts & Bolts</h5>
+            <ul class="list-unstyled">
+              <li><a href="/login">Account Login</a></li>
+              <li><a href="/guide">The Crowd Supply Guide</a></li>
+              <li><a href="/apply">Project Application</a></li>
+              <li><a href="/field-reports">Submit a Field Report</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md col-footer-follow">
+            <h5>Follow Us</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a href="https://discord.gg/7p5huQd">
+                  Discord
+                  <i class="ms-1 bi bi-discord"></i>
+                </a>
+              </li>
+              <li>
+                <a href="https://twitter.com/crowd_supply">
+                  Twitter/X
+                  <i class="ms-1 bi bi-twitter-x"></i>
+                </a>
+              </li>
+              <li>
+                <a href="https://bsky.app/profile/crowdsupply.bsky.social">
+                  Bluesky
+                  <i class="ms-1 bi bi-bluesky"></i>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/crowdsupply">
+                  Instagram
+                  <i class="ms-1 bi bi-instagram"></i>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.youtube.com/CrowdSupplyTeardown">
+                  YouTube
+                  <i class="ms-1 bi bi-youtube"></i>
+                </a>
+              </li>
+              <li>
+                <a href="https://hachyderm.io/@crowdsupply">
+                  Fediverse
+                  <i class="ms-1 bi bi-mastodon"></i>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/company/crowdsupply">
+                  LinkedIn
+                  <i class="ms-1 bi bi-linkedin"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+        <div class="row">
+          <div class="col-12">
+            <div class="pt-4 border-top">
+              <p>Based in Portland, Oregon. Accepting projects worldwide.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  
+
+  
+    
+    <script src="/_mvnd/assets/main-6iREjGeT.js" type="module"></script>
+  
+</body>
+</html>
+
+
+
